@@ -1,0 +1,96 @@
+{
+ "city": "New York",
+ "state": "NY",
+ "stateName": "New York",
+ "citySlug": "new-york",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "Luggage storage in New York City: Amtrak bag storage at Moynihan Train Hall (Penn Station) and staffed baggage storage at JFK Terminals 1 and 4, with hours and listed prices.",
+ "intro": "The official options we could confirm are a staffed Amtrak counter at Penn Station's Moynihan Train Hall and staffed baggage storage in two JFK terminals. For anywhere else in the city, app-booked drop-off shops are the practical choice.",
+ "listings": [
+  {
+   "name": "Amtrak luggage storage — Moynihan Train Hall (Penn Station)",
+   "website": "https://moynihantrainhall.nyc/about/faq/",
+   "locationNote": "Amtrak Customer Service desk inside Moynihan Train Hall, Eighth Avenue between 31st and 33rd Streets, Manhattan",
+   "facts": [
+    {
+     "label": "Who can use it",
+     "value": "All passengers through the station, regardless of railroad (per the Moynihan Train Hall FAQ); Amtrak also serves the general public with photo ID"
+    },
+    {
+     "label": "Price",
+     "value": "$20 per item per 24 hours with an Amtrak ticket; $30 per item per 24 hours for the general public (Amtrak rates as listed on December 1, 2026)"
+    }
+   ],
+   "notes": "Arrange it at the Amtrak Customer Service desk in the Train Hall.",
+   "sources": [
+    {
+     "label": "Moynihan Train Hall FAQ",
+     "url": "https://moynihantrainhall.nyc/about/faq/"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Smarte Carte Baggage Storage — JFK Terminal 1",
+   "website": "https://smartecarte.com/john-f-kennedy/",
+   "locationNote": "JFK Airport, Terminal 1, Queens",
+   "hours": "Every day, 7:00 a.m.–10:00 p.m. ET (per Smarte Carte JFK page)",
+   "facts": [
+    {
+     "label": "Booking",
+     "value": "Online booking link on the operator page"
+    },
+    {
+     "label": "Also sells",
+     "value": "Boxes, tape, bags, bubble wrap, locks, bag wrap"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Smarte Carte JFK page",
+     "url": "https://smartecarte.com/john-f-kennedy/"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "Smarte Carte Baggage Storage — JFK Terminal 4",
+   "website": "https://smartecarte.com/john-f-kennedy/",
+   "locationNote": "JFK Airport, Terminal 4, Queens",
+   "hours": "Every day, 24 hours (per Smarte Carte JFK page)",
+   "facts": [
+    {
+     "label": "Booking",
+     "value": "Online booking link on the operator page"
+    }
+   ],
+   "notes": "The only counter on this page open around the clock.",
+   "sources": [
+    {
+     "label": "Smarte Carte JFK page",
+     "url": "https://smartecarte.com/john-f-kennedy/"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  }
+ ],
+ "tips": [
+  "Newark (EWR): the airport's official services page lists baggage carts, a baggage office, and oversized baggage, but no luggage storage (checked December 1, 2026).",
+  "If your day is in Midtown and you leave from Penn Station, the Moynihan counter avoids carrying bags across town.",
+  "Terminal 4 storage is open 24 hours, which helps with red-eye departures."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Penn Station in New York?",
+   "a": "Yes. Amtrak provides luggage storage at Moynihan Train Hall for passengers of any railroad; arrange it at the Amtrak Customer Service desk. Amtrak lists $20 per item per 24 hours for ticketed customers and $30 for the general public."
+  },
+  {
+   "q": "Is there luggage storage at JFK?",
+   "a": "Yes, Smarte Carte runs baggage storage in Terminal 1 (7 a.m.–10 p.m.) and Terminal 4 (24 hours), per its JFK page."
+  }
+ ]
+}

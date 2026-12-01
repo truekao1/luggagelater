@@ -1,0 +1,27 @@
+{
+  "city": "City",
+  "state": "ST",
+  "stateName": "State",
+  "citySlug": "city-slug",
+  "lastUpdated": "YYYY-MM-DD",
+  "metaDescription": "One sentence for search results.",
+  "intro": "Two or three sentences on where official bag storage is in this city.",
+  "listings": [
+    {
+      "name": "Operator — station or terminal",
+      "website": "https://operator location page",
+      "address": { "street": "", "locality": "", "region": "ST", "postalCode": "" },
+      "phone": "",
+      "hours": "Only if the page states it",
+      "facts": [
+        { "label": "Price", "value": "As listed on <date>" },
+        { "label": "Where", "value": "Terminal or level" }
+      ],
+      "notes": "",
+      "sources": [{ "label": "Location page", "url": "https://..." }],
+      "lastChecked": "YYYY-MM-DD"
+    }
+  ],
+  "tips": [],
+  "faqs": [{ "q": "", "a": "" }]
+}

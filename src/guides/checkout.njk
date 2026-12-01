@@ -1,0 +1,54 @@
+---
+layout: base.njk
+permalink: /guides/where-to-leave-luggage-after-hotel-checkout/
+eleventyComputed:
+  title: "Where to leave luggage after hotel checkout · {{ site.name }}"
+  description: "Your options between checkout and a late flight or train: hotel bag hold, station baggage rooms, airport storage, and app-based drop-off shops — and what each costs."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "Where to leave luggage after hotel checkout"
+    datePublished: "2026-12-01"
+    dateModified: "2026-12-01"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: After-checkout guide
+      url: /guides/where-to-leave-luggage-after-hotel-checkout/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>Where to leave luggage after hotel checkout</h1>
+  <p class="lede">Four options, in the order most travelers should try them.</p>
+
+  <h2>1. Ask the hotel first</h2>
+  <p>Most hotels will hold a guest's bags at the front desk for the rest of the day, often free or for a tip. Ask at checkout what time the bell desk closes and whether there is a fee. This only helps if your day is near the hotel.</p>
+
+  <h2>2. A staffed counter at your station or airport</h2>
+  <p>Some big stations and airports have staffed baggage storage; many do not. Amtrak offers temporary bag storage at many staffed stations at $20 per item per 24 hours for ticketed customers and $30 for the general public with photo ID (Amtrak rates as listed on December 1, 2026). Airport storage is usually a concession run by a company such as Smarte Carte, and only in some terminals. Our city pages list the counters that official pages confirm.</p>
+
+  <h2>3. A drop-off shop booked in an app</h2>
+  <p>Networks such as Bounce, LuggageHero, and Radical Storage partner with shops, cafés, and hotels that hold bags for a daily fee per bag. They are usually the closest option to where you want to spend the day, and you book and pay online before you arrive. Check the opening hours of the specific shop: you have to pick up before it closes.</p>
+
+  <h2>4. Ship it or check it early</h2>
+  <p>Some airlines run early or night-before bag drops at hub airports for specific dates; check your airline's site. Shipping a bag home is another option for heavy shopping or gear.</p>
+
+  <h2>Before you hand over a bag</h2>
+  <ul>
+    <li>Keep passports, medication, laptops, and valuables with you.</li>
+    <li>Photograph the bag and the claim ticket.</li>
+    <li>Confirm the pickup deadline; stations and shops close, and a missed pickup can mean a missed flight.</li>
+  </ul>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>

@@ -1,0 +1,54 @@
+{
+ "city": "Chicago",
+ "state": "IL",
+ "stateName": "Illinois",
+ "citySlug": "chicago",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "Luggage storage in Chicago: the staffed parcel check at Chicago Union Station, its price and station hours, plus how to find a drop-off near the Loop.",
+ "intro": "Chicago Union Station is the one official staffed bag-storage counter we could confirm downtown. It is in the station's Concourse area, and the station itself closes overnight, so plan your pickup around its hours.",
+ "listings": [
+  {
+   "name": "Parcel check — Chicago Union Station",
+   "website": "https://chicagounionstation.com/information/faq",
+   "address": {
+    "street": "225 South Canal Street",
+    "locality": "Chicago",
+    "region": "IL",
+    "postalCode": "60606"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Station open 7 days a week, 5:00 a.m.–12:00 a.m. (per station contact page); confirm parcel-check hours on arrival",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$20 per bag (as listed on the station FAQ, December 1, 2026)"
+    },
+    {
+     "label": "Where",
+     "value": "Baggage Check is on the Concourse level; see the station map"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Chicago Union Station FAQ",
+     "url": "https://chicagounionstation.com/information/faq"
+    },
+    {
+     "label": "Chicago Union Station contact & hours",
+     "url": "https://chicagounionstation.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  }
+ ],
+ "tips": [
+  "The station closes from midnight to 5 a.m., so bags must be collected before midnight.",
+  "For a day near the Magnificent Mile or the lakefront, an app-booked drop-off shop is usually closer than Union Station."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Chicago Union Station?",
+   "a": "Yes. The station FAQ says storage in parcel check is available for $20 per bag. The station is open 5 a.m. to midnight."
+  }
+ ]
+}
