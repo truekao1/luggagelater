@@ -1,0 +1,98 @@
+{
+ "city": "Los Angeles",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "los-angeles",
+ "lastUpdated": "2026-12-01",
+ "metaDescription": "Luggage storage in Los Angeles: the Amtrak parcel check at Union Station, a storage office near LAX with curbside pickup, and what LAX and Burbank airports offer (no lockers).",
+ "intro": "Los Angeles Union Station has no public lockers, but Amtrak's parcel check on the passenger concourse stores bags for passengers and the public. LAX says it no longer has lockers or oversize storage, so the nearest staffed option for airport travelers is a storage office about five minutes from the terminals.",
+ "listings": [
+  {
+   "name": "Amtrak parcel check — Los Angeles Union Station",
+   "website": "https://unionstationla.com/visit/",
+   "address": {
+    "street": "800 North Alameda Street",
+    "locality": "Los Angeles",
+    "region": "CA",
+    "postalCode": "90012"
+   },
+   "hours": "Daily, 4:15 a.m.–10:30 p.m. (per Pacific Surfliner station guide)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$20 per item per 24 hours with an Amtrak ticket; $30 per item for the general public with photo ID (Amtrak rates as listed on December 1, 2026)"
+    },
+    {
+     "label": "Where",
+     "value": "Baggage claim and parcel check, behind the Subway shop on the passenger concourse"
+    }
+   ],
+   "notes": "The station says public lockers are not available; temporary luggage storage is through Amtrak Baggage Services.",
+   "sources": [
+    {
+     "label": "Union Station Los Angeles visit page",
+     "url": "https://unionstationla.com/visit/"
+    },
+    {
+     "label": "Pacific Surfliner LA Union Station guide",
+     "url": "https://www.pacificsurfliner.com/blog/station-highlight-los-angeles/"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    },
+    {
+     "label": "Amtrak Los Angeles station page",
+     "url": "https://www.amtrak.com/stations/lax"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  },
+  {
+   "name": "LAX Luggage Storage (Bellanca Ave)",
+   "website": "https://www.laxluggagestorage.com/",
+   "address": {
+    "street": "8622 Bellanca Avenue, Suite G",
+    "locality": "Los Angeles",
+    "region": "CA",
+    "postalCode": "90045"
+   },
+   "phone": "1-310-670-4186",
+   "hours": "Daily including holidays, 6:00 a.m.–10:00 p.m. (per operator site); after-hours on request for an extra charge",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Carry-on $15, check-in size $18, special size (golf bags, surfboards, bikes, etc.) $25, each per day per piece (as listed on December 1, 2026)"
+    },
+    {
+     "label": "Curbside service",
+     "value": "Terminal curbside pick-up or drop-off $5 per piece; $35 minimum spend for curbside, $25 minimum for self-service (as listed on December 1, 2026)"
+    }
+   ],
+   "notes": "Independent storefront about five minutes from the terminals (per operator site). Call after collecting bags and they meet you curbside.",
+   "sources": [
+    {
+     "label": "LAX Luggage Storage site",
+     "url": "https://www.laxluggagestorage.com/"
+    }
+   ],
+   "lastChecked": "2026-12-01"
+  }
+ ],
+ "tips": [
+  "LAX: the airport FAQ says LAX no longer has electronic lockers or oversize item storage, and points to the Baggage Services category of its tenant directory (checked December 1, 2026).",
+  "Hollywood Burbank (BUR): the airport's general services page lists skycaps and lost and found but no luggage storage (checked December 1, 2026).",
+  "Union Station's parcel check closes at 10:30 p.m., so collect bags before then.",
+  "For a day in Hollywood, Santa Monica or Downtown away from Union Station, an app-booked drop-off shop is usually closer."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at LA Union Station?",
+   "a": "Yes. Amtrak's parcel check behind the Subway shop on the passenger concourse is open 4:15 a.m. to 10:30 p.m. daily. Amtrak lists $20 per item per 24 hours with a ticket and $30 for the general public (December 1, 2026)."
+  },
+  {
+   "q": "Does LAX have luggage lockers?",
+   "a": "No. The LAX FAQ says the airport no longer has electronic lockers or oversize item storage. LAX Luggage Storage on Bellanca Avenue, about five minutes away, offers curbside pickup for a fee."
+  }
+ ]
+}

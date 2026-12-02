@@ -2,7 +2,9 @@
 
 Used by the nightly city-page routine. One city per night.
 
-1. Pick a travel-heavy city not yet in `data/cities/` (candidates: Washington DC, Los Angeles, Boston, Philadelphia, Seattle, San Francisco, Las Vegas, Miami, Fort Lauderdale, New Orleans).
+As of 2026-12-02, LuggageLater ships short pages: at least one sourced listing is enough. Do not skip a city for being under 8 listings. Still never invent listings. Still official sources only. Still do not list individual Bounce, LuggageHero, or Radical Storage shops.
+
+1. Pick a travel-heavy city not yet in `data/cities/` (candidates: Washington DC, Boston, Philadelphia, Seattle, San Francisco, Las Vegas, Miami, Fort Lauderdale, New Orleans).
 2. Official sources only:
    - Amtrak staffed stations with temporary bag storage (station page on amtrak.com; rates on https://www.amtrak.com/baggage-services). amtrak.com blocks curl — use a fetch tool.
    - Station operator pages (e.g. Union Station FAQs).
