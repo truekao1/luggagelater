@@ -1,0 +1,65 @@
+{
+  "city": "Washington",
+  "state": "DC",
+  "stateName": "District of Columbia",
+  "citySlug": "washington",
+  "lastUpdated": "2026-12-02",
+  "metaDescription": "Luggage storage in Washington, DC: Amtrak's parcel check at Union Station (Gate A, 6:30 a.m.–9:45 p.m.), plus what Reagan National and Dulles airports say (no airport storage).",
+  "intro": "Washington Union Station has one official place to leave bags: Amtrak's parcel check near Gate A on the Amtrak concourse, open to travelers and the public. Neither Reagan National (DCA) nor Dulles (IAD) offers luggage storage, according to the airports' own pages.",
+  "listings": [
+    {
+      "name": "Amtrak parcel check — Washington Union Station",
+      "website": "https://www.unionstationdc.com/rail/",
+      "address": {
+        "street": "50 Massachusetts Ave. NE",
+        "locality": "Washington",
+        "region": "DC",
+        "postalCode": "20002"
+      },
+      "phone": "(202) 898-1592",
+      "hours": "Daily, 6:30 a.m.–9:45 p.m. (per Union Station rail page)",
+      "facts": [
+        {
+          "label": "Where",
+          "value": "Parcel check at Gate A on the Amtrak concourse (per Union Station rail page and FAQ)"
+        },
+        {
+          "label": "Price",
+          "value": "Amtrak's baggage services page lists $20 per item per 24 hours with an Amtrak ticket and $30 per item for the general public with photo ID (as listed on 2026-12-02). Union Station's rail page lists $10 per bag with an Amtrak, MARC or VRE ticket and $20 without a ticket (as listed on 2026-12-02); confirm at the counter."
+        }
+      ],
+      "notes": "Phone is the baggage storage number given in the Union Station FAQ.",
+      "sources": [
+        {
+          "label": "Union Station D.C. rail page",
+          "url": "https://www.unionstationdc.com/rail/"
+        },
+        {
+          "label": "Union Station D.C. FAQ",
+          "url": "https://www.unionstationdc.com/faq/"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ],
+  "tips": [
+    "Reagan National (DCA): the airport's baggage storage page says it does not offer or endorse any baggage storage, and its FAQ says baggage storage is not available at the airport (checked December 2, 2026).",
+    "Dulles (IAD): the airport FAQ says that, due to TSA security regulations, it does not provide a designated storage area for luggage and suggests asking your airline about early bag check (checked December 2, 2026).",
+    "Union Station's parcel check closes at 9:45 p.m., so pick bags up before then if you are catching a late train or bus.",
+    "For a day on the Mall, in Georgetown or near the airports, an app-booked drop-off shop is usually closer than Union Station."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Union Station in Washington, DC?",
+      "a": "Yes. Amtrak's parcel check near Gate A on the Amtrak concourse is open 6:30 a.m. to 9:45 p.m. daily. Amtrak lists $20 per item per 24 hours with a ticket and $30 for the general public; Union Station's own page lists $10 and $20 (both as listed on December 2, 2026), so confirm at the counter."
+    },
+    {
+      "q": "Do Reagan National or Dulles airports have luggage storage?",
+      "a": "No. Reagan National says baggage storage is not available at the airport, and Dulles says it does not provide a designated luggage storage area because of TSA regulations (checked December 2, 2026)."
+    }
+  ]
+}
