@@ -1,0 +1,64 @@
+{
+ "city": "Dallas",
+ "state": "TX",
+ "stateName": "Texas",
+ "citySlug": "dallas",
+ "lastUpdated": "2026-12-03",
+ "metaDescription": "Luggage storage in Dallas: Amtrak's fee-based bag storage at Eddie Bernice Johnson Union Station downtown ($20 per item with a ticket, $30 for the public, as listed on 2026-12-03), plus tips for DFW and Love Field.",
+ "intro": "Downtown Dallas has one official place to leave bags that we could confirm: Amtrak's staffed station at Eddie Bernice Johnson Union Station on South Houston Street, which lists bag storage for a fee. The station is also served by DART light rail and TRE trains. We did not confirm a luggage storage service at DFW or Dallas Love Field on the airports' own websites.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Eddie Bernice Johnson Union Station",
+   "website": "https://www.amtrak.com/stations/dal",
+   "address": {
+    "street": "400 South Houston Street",
+    "locality": "Dallas",
+    "region": "TX",
+    "postalCode": "75202-4840"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists checked baggage service 9:00 a.m.–7:00 p.m. daily (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-03."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed Amtrak station inside Union Station; the station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page).",
+   "sources": [
+    {
+     "label": "Amtrak Dallas station page",
+     "url": "https://www.amtrak.com/stations/dal"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  }
+ ],
+ "tips": [
+  "Amtrak's listed baggage hours at Dallas are 9 a.m. to 7 p.m., so plan to collect bags before evening.",
+  "DFW Airport and Dallas Love Field: we did not find a luggage storage service on either airport's website (checked December 3, 2026). Ask your airline about early bag check, or use an app-booked drop-off shop.",
+  "For a day in Deep Ellum, Uptown or near the airports, an app-booked drop-off shop is usually closer than Union Station."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Union Station in Dallas?",
+   "a": "Yes. Amtrak's station page for Eddie Bernice Johnson Union Station lists bag storage for a fee. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 3, 2026)."
+  },
+  {
+   "q": "Does DFW Airport have luggage storage?",
+   "a": "We did not find a luggage storage service on DFW's own website (checked December 3, 2026). Ask your airline about early bag check, or use an app-booked storage shop in the city."
+  }
+ ]
+}
