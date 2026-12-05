@@ -1,0 +1,64 @@
+{
+ "city": "Houston",
+ "state": "TX",
+ "stateName": "Texas",
+ "citySlug": "houston",
+ "lastUpdated": "2026-12-04",
+ "metaDescription": "Luggage storage in Houston: Amtrak's fee-based bag storage at the downtown station on Washington Avenue ($20 per item with a ticket, $30 for the public, as listed on 2026-12-04), plus what IAH and Hobby offer.",
+ "intro": "Houston has one official place to leave bags that we could confirm: Amtrak's staffed station at 902 Washington Avenue, on the edge of downtown, which lists bag storage. Amtrak's baggage services page sets the fee per item per 24 hours. Neither George Bush Intercontinental (IAH) nor Hobby (HOU) lists a luggage storage service on its own services page.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Houston Amtrak Station",
+   "website": "https://www.amtrak.com/stations/hos",
+   "address": {
+    "street": "902 Washington Avenue",
+    "locality": "Houston",
+    "region": "TX",
+    "postalCode": "77002"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists checked baggage service 10:00 a.m.–8:00 p.m. daily (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-04."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed Amtrak station building with a waiting room; the station page lists \"Bag storage\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page says a storage fee may apply.",
+   "sources": [
+    {
+     "label": "Amtrak Houston station page",
+     "url": "https://www.amtrak.com/stations/hos"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  }
+ ],
+ "tips": [
+  "Amtrak's listed baggage hours in Houston are 10 a.m. to 8 p.m., so plan to drop off and collect bags within that window.",
+  "IAH and Hobby: the airports' own services pages list baggage carts but no luggage storage service (checked December 4, 2026). Ask your airline about early bag check, or use an app-booked drop-off shop.",
+  "For a day in Midtown, Montrose, the Museum District or near NRG Park, an app-booked drop-off shop is usually closer than the Amtrak station."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at the Amtrak station in Houston?",
+   "a": "Yes. Amtrak's Houston station page lists bag storage. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 4, 2026)."
+  },
+  {
+   "q": "Does IAH or Hobby Airport have luggage storage?",
+   "a": "We did not find a luggage storage service on the services pages for George Bush Intercontinental (IAH) or William P. Hobby (HOU) (checked December 4, 2026). Ask your airline about early bag check, or use an app-booked storage shop in the city."
+  }
+ ]
+}
