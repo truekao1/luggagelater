@@ -1,0 +1,62 @@
+{
+ "city": "Philadelphia",
+ "state": "PA",
+ "stateName": "Pennsylvania",
+ "citySlug": "philadelphia",
+ "lastUpdated": "2026-12-05",
+ "metaDescription": "Luggage storage in Philadelphia: PHL airport has no lockers, but the Philadelphia Airport Marriott at Terminal B sells day passes that include bag storage (from $70 as listed on 2026-12-05), plus tips for 30th Street Station and Center City.",
+ "intro": "Philadelphia International Airport (PHL) says it does not provide lockers or stored-luggage facilities. The one airport option its help page points to is a day pass at the Philadelphia Airport Marriott, connected to Terminal B, which includes luggage storage and is booked through ResortPass.",
+ "listings": [
+  {
+   "name": "Day pass with luggage storage — Philadelphia Airport Marriott (PHL Terminal B)",
+   "website": "https://www.resortpass.com/hotels/philadelphia-airport-marriott",
+   "address": {
+    "street": "One Arrivals Road, Terminal B",
+    "locality": "Philadelphia",
+    "region": "PA",
+    "postalCode": "19153"
+   },
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Day Pass from $70, as listed on ResortPass on 2026-12-05 (the airport help page says to contact Marriott directly for pricing)"
+    },
+    {
+     "label": "Where",
+     "value": "Hotel connected by skywalk to Terminal B, outside security (per ResortPass listing)"
+    },
+    {
+     "label": "How to book",
+     "value": "The airport help page says passengers must sign up through ResortPass; the day pass is described as \"Stow your bags and settle in\" with fitness center and business center access"
+    }
+   ],
+   "notes": "This is the only bag-holding option the PHL airport help page names at the airport. Storage hours are not stated on either page, so confirm your drop-off and pickup times when booking.",
+   "sources": [
+    {
+     "label": "PHL Knowledge Base: Luggage Storage",
+     "url": "https://phl.helpscoutdocs.com/article/328-luggage-storage"
+    },
+    {
+     "label": "ResortPass: Philadelphia Airport Marriott day passes",
+     "url": "https://www.resortpass.com/hotels/philadelphia-airport-marriott"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ],
+ "tips": [
+  "PHL's own FAQ answers \"Does the airport have storage lockers?\" with \"No. The Airport does not provide stored luggage facilities\" (checked December 5, 2026). Ask your airline about early bag check if you only need a few hours.",
+  "The Marriott day pass bundles fitness center and business center access with bag storage; if you only need to drop bags in Center City or near the stadiums, an app-booked drop-off shop is usually cheaper.",
+  "Taking Amtrak? Check the William H. Gray III 30th Street Station page on amtrak.com for bag storage before you go; we could not read Amtrak's page on December 5, 2026, so it is not listed here yet."
+ ],
+ "faqs": [
+  {
+   "q": "Does Philadelphia Airport have luggage storage?",
+   "a": "Not inside the airport. PHL says it does not provide stored-luggage facilities. Its help page points travelers to day passes at the Philadelphia Airport Marriott (Terminal B), which include luggage storage and are booked through ResortPass (checked December 5, 2026)."
+  },
+  {
+   "q": "How much does the Philadelphia Airport Marriott day pass cost?",
+   "a": "ResortPass listed the Day Pass from $70 on December 5, 2026. Prices can change; check the listing or contact the hotel."
+  }
+ ]
+}
