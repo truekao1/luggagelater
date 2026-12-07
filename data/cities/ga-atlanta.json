@@ -1,0 +1,64 @@
+{
+ "city": "Atlanta",
+ "state": "GA",
+ "stateName": "Georgia",
+ "citySlug": "atlanta",
+ "lastUpdated": "2026-12-06",
+ "metaDescription": "Luggage storage in Atlanta: Amtrak's fee-based bag storage at the Peachtree Street station ($20 per item with a ticket, $30 for the public, as listed on 2026-12-06), plus what Hartsfield-Jackson (ATL) offers.",
+ "intro": "Atlanta has one official place to leave bags that we could confirm: Amtrak's staffed station at 1688 Peachtree Street NW, north of Midtown, which lists bag storage. Amtrak's baggage services page sets the fee per item per 24 hours. Hartsfield-Jackson Atlanta International Airport (ATL) does not list a luggage storage service on its amenities page.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Atlanta Peachtree Station",
+   "website": "https://www.amtrak.com/stations/atl",
+   "address": {
+    "street": "1688 Peachtree Street NW",
+    "locality": "Atlanta",
+    "region": "GA",
+    "postalCode": "30309"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists checked baggage service daily 7:30 a.m.–3:00 p.m. and 6:00 p.m.–11:59 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-06."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed Amtrak station building with a waiting room in the Brookwood Hills neighborhood; the station page lists \"Bag storage\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page says a storage fee may apply.",
+   "sources": [
+    {
+     "label": "Amtrak Atlanta station page",
+     "url": "https://www.amtrak.com/stations/atl"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  }
+ ],
+ "tips": [
+  "Amtrak's listed baggage hours in Atlanta are split: 7:30 a.m. to 3:00 p.m. and 6:00 p.m. to 11:59 p.m. daily, so avoid planning a drop-off or pickup between 3 and 6 p.m.",
+  "Hartsfield-Jackson (ATL): the airport's amenities page lists lounges, banking, Wi-Fi, chapels and other services but no luggage storage or lockers (checked December 6, 2026). Ask your airline about early bag check, or use an app-booked drop-off shop.",
+  "The Amtrak station is on Peachtree Street in Brookwood Hills, a few miles north of downtown; for a day downtown, at the stadiums or near Centennial Olympic Park, an app-booked drop-off shop is usually closer."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at the Amtrak station in Atlanta?",
+   "a": "Yes. Amtrak's Atlanta (Peachtree) station page lists bag storage. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 6, 2026)."
+  },
+  {
+   "q": "Does Atlanta airport have luggage storage?",
+   "a": "We did not find a luggage storage service or lockers on Hartsfield-Jackson's airport amenities page (checked December 6, 2026). Ask your airline about early bag check, or use an app-booked storage shop in the city."
+  }
+ ]
+}
