@@ -1,0 +1,132 @@
+{
+ "city": "Miami",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "miami",
+ "lastUpdated": "2026-12-07",
+ "metaDescription": "Luggage storage in Miami: Communitel's baggage rooms at Miami International Airport (Terminals E and H, 5 a.m.-9 p.m., from $12 per bag per day as listed on 2026-12-07) and Amtrak's fee-based bag storage at the Miami station.",
+ "intro": "Miami International Airport (MIA) is one of the few big US airports with a staffed baggage room: Communitel runs storage before security on Level 2 of Central Terminal E and South Terminal H, open 5 a.m. to 9 p.m., priced by bag size, for traveling passengers with ID and a flight ticket. Amtrak's staffed Miami station on NW 37th Avenue also lists fee-based bag storage.",
+ "listings": [
+  {
+   "name": "Communitel Baggage Storage — MIA Central Terminal E",
+   "website": "https://communitelbaggagestorage.com/",
+   "locationNote": "Miami International Airport, Central Terminal E, Level 2, before security",
+   "phone": "(305) 869-1163",
+   "hours": "Daily 5:00 a.m.–9:00 p.m. (per Communitel's site and the airport services page)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Communitel lists daily rates by bag size: 0-18 in $12.00, 18-24 in $14.00, 24-32 in $16.00, 32-40 in $18.00, 40 in-4 ft $22.00, 4-10 ft $24.00, as listed on 2026-12-07 (prices may change without notice, per the airport's flyer)."
+    },
+    {
+     "label": "Who can use it",
+     "value": "Traveling passengers only: bring photo ID (driver's license or passport) and your flight ticket, per Communitel's site"
+    },
+    {
+     "label": "Also offered",
+     "value": "Notary services, $10 affidavits with ID, and baggage supplies (bags, straps, locks, tape), per the airport page and Communitel's site"
+    }
+   ],
+   "sources": [
+    {
+     "label": "MIA services & amenities (Baggage Checkroom/Storage)",
+     "url": "https://www.miami-airport.com/services-and-amenities.asp"
+    },
+    {
+     "label": "Communitel Baggage Storage site",
+     "url": "https://communitelbaggagestorage.com/"
+    },
+    {
+     "label": "MIA Communitel baggage flyer (rates)",
+     "url": "https://www.miami-airport.com/library/pdfdoc/CommunitelBaggageFlyer.pdf"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Communitel Baggage Storage — MIA South Terminal H",
+   "website": "https://communitelbaggagestorage.com/",
+   "locationNote": "Miami International Airport, South Terminal H, Level 2, before security",
+   "phone": "(305) 869-1148",
+   "hours": "Daily 5:00 a.m.–9:00 p.m. (per Communitel's site and the airport services page)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Communitel lists daily rates by bag size: 0-18 in $12.00, 18-24 in $14.00, 24-32 in $16.00, 32-40 in $18.00, 40 in-4 ft $22.00, 4-10 ft $24.00, as listed on 2026-12-07 (prices may change without notice, per the airport's flyer)."
+    },
+    {
+     "label": "Who can use it",
+     "value": "Traveling passengers only: bring photo ID (driver's license or passport) and your flight ticket, per Communitel's site"
+    },
+    {
+     "label": "Also offered",
+     "value": "Notary services, $10 affidavits with ID, and baggage supplies (bags, straps, locks, tape), per the airport page and Communitel's site"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Communitel Baggage Storage site",
+     "url": "https://communitelbaggagestorage.com/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Amtrak bag storage — Miami Station",
+   "website": "https://www.amtrak.com/stations/mia",
+   "address": {
+    "street": "8303 NW 37th Avenue",
+    "locality": "Miami",
+    "region": "FL",
+    "postalCode": "33147"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists checked baggage service daily 6:00 a.m.–7:00 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-07."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed Amtrak station building with a waiting room in the Hialeah area; the station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station is far from Miami Beach and downtown.",
+   "sources": [
+    {
+     "label": "Amtrak Miami station page",
+     "url": "https://www.amtrak.com/stations/mia"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  }
+ ],
+ "tips": [
+  "MIA's baggage rooms close at 9 p.m. and open at 5 a.m., so they will not work for a late-night pickup; plan around those hours.",
+  "Communitel only accepts traveling passengers (photo ID plus flight ticket). If you are not flying, use Amtrak's storage or an app-booked drop-off shop.",
+  "The Amtrak station is in the Hialeah area, northwest of downtown; for a day in South Beach, Brickell or downtown, an app-booked drop-off shop is usually closer."
+ ],
+ "faqs": [
+  {
+   "q": "Does Miami airport have luggage storage?",
+   "a": "Yes. Communitel Baggage Storage is before security on Level 2 of Central Terminal E and South Terminal H, open daily 5 a.m. to 9 p.m. Daily rates run from $12.00 (up to 18 inches) to $24.00 (4 to 10 feet), as listed on December 7, 2026."
+  },
+  {
+   "q": "Can anyone leave bags at MIA's baggage room?",
+   "a": "No. Communitel says only traveling passengers may store luggage, with photo ID and a flight ticket."
+  },
+  {
+   "q": "Can I store luggage at the Amtrak station in Miami?",
+   "a": "Yes. Amtrak's Miami station page lists bag storage with a fee. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 7, 2026)."
+  }
+ ]
+}
