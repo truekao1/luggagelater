@@ -1,0 +1,115 @@
+{
+ "city": "Boston",
+ "state": "MA",
+ "stateName": "Massachusetts",
+ "citySlug": "boston",
+ "lastUpdated": "2026-12-08",
+ "metaDescription": "Luggage storage in Boston: Amtrak's fee-based bag storage at South Station ($20/$30 per item per 24 hours as listed on 2026-12-08) and Boston Water Taxi's day storage at Rowes Wharf. Logan Airport lists none.",
+ "intro": "Boston Logan Airport has no luggage storage listed on Massport's passenger services page, so official options are downtown. Amtrak's staffed South Station lists fee-based bag storage, open to Amtrak customers and the general public, and Boston Water Taxi stores bags for the day at its Rowes Wharf office when you buy a water-taxi ticket to or from the airport.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Boston South Station",
+   "website": "https://www.amtrak.com/stations/bos",
+   "address": {
+    "street": "2 South Station",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02110"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists the station waiting room as open daily 5:00 a.m.–11:59 p.m. and passenger assistance daily 5:00 a.m.–10:00 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-08."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed Amtrak station building with a waiting room; the station page lists \"Bag storage (with Fee)\" (it also lists no checked baggage service)"
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). Amtrak's Back Bay and North Station pages both list \"No bag storage\" as of 2026-12-08.",
+   "sources": [
+    {
+     "label": "Amtrak Boston South Station page",
+     "url": "https://www.amtrak.com/stations/bos"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Boston Water Taxi luggage storage — Rowes Wharf",
+   "website": "https://www.bostonwatertaxi.com/faq",
+   "address": {
+    "street": "60 Rowes Wharf (Ferry Terminal Building)",
+    "locality": "Boston",
+    "region": "MA",
+    "postalCode": "02110"
+   },
+   "phone": "(617) 406-8584 (pickup line; call when on your way to drop bags) / (617) 261-6620 (office)",
+   "hours": "Office hours listed as daily 8 a.m.–6 p.m. (contact page); the FAQ lists seasonal water-taxi hours of 8 a.m.–5 p.m. from November 1 to April 30, so call to confirm. No overnight storage.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Storage is sold only with a water-taxi ticket: $30 per person one-way taxi plus storage, $45 per person round trip plus storage (same-day round trip), as listed on 2026-12-08."
+    },
+    {
+     "label": "Where",
+     "value": "Locked private room at the company's downtown office at Rowes Wharf, by the Boston Harbor Hotel, about a block from Aquarium (Blue Line) station"
+    },
+    {
+     "label": "Good for",
+     "value": "Storing bags for the day before or after a Logan Airport flight or cruise, with the water taxi ride to or from the airport included, per the operator's site"
+    }
+   ],
+   "notes": "Boston Water Taxi is run by Rowes Wharf Water Transport. The FAQ says staff are not always at the office, so call 617-406-8584 (option 1) on your way. Its luggage page also lists a $62.50 cruise ship package (Flynn Cruiseport pickup, day storage, then the airport), as listed on 2026-12-08.",
+   "sources": [
+    {
+     "label": "Boston Water Taxi FAQ (luggage storage)",
+     "url": "https://www.bostonwatertaxi.com/faq"
+    },
+    {
+     "label": "Boston Water Taxi contact page (address, office hours)",
+     "url": "https://www.bostonwatertaxi.com/contact"
+    },
+    {
+     "label": "Rowes Wharf Water Transport luggage storage page",
+     "url": "https://www.roweswharfwatertransport.net/luggage-storage"
+    },
+    {
+     "label": "Rowes Wharf Water Transport FAQ",
+     "url": "https://www.roweswharfwatertransport.net/faq"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ],
+ "tips": [
+  "Massport's Logan Airport passenger services page lists no luggage storage or lockers (checked 2026-12-08), so do not plan on leaving bags at the airport.",
+  "Of Boston's three Amtrak stations, only South Station lists bag storage; Back Bay and North Station both list \"No bag storage\" (checked 2026-12-08).",
+  "Boston Water Taxi's storage is a day service tied to a water-taxi ticket and has no overnight storage. In winter its listed hours end by 5–6 p.m., so a late-evening pickup will not work.",
+  "For a long layover at Logan, the SL1 Silver Line runs from the terminals to South Station, where Amtrak's bag storage is; for neighborhoods like Back Bay or the North End, an app-booked drop-off shop is usually closer."
+ ],
+ "faqs": [
+  {
+   "q": "Does Boston Logan Airport have luggage storage?",
+   "a": "No storage is listed on Massport's Logan Airport passenger services page (checked December 8, 2026). Boston Water Taxi will store bags for the day at Rowes Wharf with a water-taxi ticket to or from the airport ($30 one-way or $45 round trip per person, as listed on December 8, 2026)."
+  },
+  {
+   "q": "Can I store luggage at South Station in Boston?",
+   "a": "Yes. Amtrak's South Station page lists bag storage with a fee. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 8, 2026)."
+  },
+  {
+   "q": "Is there bag storage at Back Bay or North Station?",
+   "a": "Not from Amtrak: both station pages list \"No bag storage\" as of December 8, 2026. South Station is the Amtrak option."
+  }
+ ]
+}
