@@ -1,0 +1,114 @@
+{
+ "city": "San Francisco",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "san-francisco",
+ "lastUpdated": "2026-12-09",
+ "metaDescription": "Luggage storage in San Francisco: the Airport Travel Agency at SFO's International Terminal (daily 6 a.m.–11 p.m., from $15 per bag per 24 hours as listed on Dec 9, 2026) and Amtrak bag storage at Emeryville, the closest Amtrak train station.",
+ "intro": "San Francisco's official luggage storage is at the airport: SFO says bags can be stored only at the Airport Travel Agency on the departures level of the International Terminal, open daily 6:00 a.m. to 11:00 p.m. Amtrak trains do not reach the city itself; its closest train station, Emeryville across the Bay, lists fee-based bag storage open to Amtrak customers and the general public. For storage in downtown neighborhoods, an app-booked drop-off shop is usually the closer option.",
+ "listings": [
+  {
+   "name": "Airport Travel Agency baggage storage — SFO International Terminal",
+   "website": "https://www.airporttravelagency.org/airport-travel-services/",
+   "locationNote": "San Francisco International Airport (SFO), Dianne Feinstein International Terminal, Departures/Ticketing Level (Level 3), near the entrance to Gates G1–G14, before security",
+   "phone": "(650) 821-1320 (*1112 from an airport courtesy phone)",
+   "hours": "Daily 6:00 a.m.–11:00 p.m. (per SFO and the Airport Travel Agency's own page)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Per piece, as listed on Dec 9, 2026 on the agency's page: laptop or briefcase up to 16\" $7 per hour / $15 for 24 hours; small suitcase $8 per hour / $20–$25 for 24 hours; 25\"–28\" suitcase $9 per hour / $30 for 24 hours; 29\" suitcase $10 per hour / $35 for 24 hours; golf bag, skis or dog kennel $35 for 24 hours; bicycle $40 for 24 hours; surf equipment $35–$60 by length."
+    },
+    {
+     "label": "Where",
+     "value": "International Terminal G side, Level 3 (departures), per SFO's baggage storage page; SFO says storage at the airport is available only at the Airport Travel Agency"
+    },
+    {
+     "label": "Reservations",
+     "value": "Not required; SFO says all bags are x-rayed before storage"
+    },
+    {
+     "label": "Oversize items",
+     "value": "Dog kennels, golf and surf equipment, skis, bicycles and canoes accepted, per SFO"
+    }
+   ],
+   "notes": "SFO's FAQ says rates are charged per 24-hour period and items stored under 24 hours are charged the 24-hour rate, while the agency's own rate table also lists hourly prices, so ask which applies when you drop off. The agency also sells bag wrapping, airline-approved boxes and padlocks.",
+   "sources": [
+    {
+     "label": "SFO baggage storage facilities page",
+     "url": "https://www.flysfo.com/passengers/services/baggage-storage-facilities"
+    },
+    {
+     "label": "SFO Airport Travel Agency listing (hours)",
+     "url": "https://www.flysfo.com/passengers/services/airport-travel-agency"
+    },
+    {
+     "label": "SFO FAQs (where to store luggage)",
+     "url": "https://www.flysfo.com/faqs"
+    },
+    {
+     "label": "Airport Travel Agency services and baggage storage rates",
+     "url": "https://www.airporttravelagency.org/airport-travel-services/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Amtrak bag storage — Emeryville station (closest Amtrak train station to San Francisco)",
+   "website": "https://www.amtrak.com/stations/emy",
+   "address": {
+    "street": "5885 Horton Street",
+    "locality": "Emeryville",
+    "region": "CA",
+    "postalCode": "94608-2037"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Amtrak lists checked baggage service daily 5:45 a.m.–10:30 p.m. (per station page); bag storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on Dec 9, 2026."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room in Emeryville, across the Bay; the station page lists \"Bag storage\" and says it is the closest Amtrak train station to San Francisco, with Amtrak Connection buses to downtown San Francisco"
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). This is in the East Bay, not in San Francisco itself.",
+   "sources": [
+    {
+     "label": "Amtrak Emeryville station page",
+     "url": "https://www.amtrak.com/stations/emy"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ],
+ "tips": [
+  "SFO's only baggage storage is the Airport Travel Agency, before security on Level 3 of the International Terminal near Gates G1–G14 (checked Dec 9, 2026). It is closed from 11 p.m. to 6 a.m., so plan late-night pickups around that.",
+  "Flying out of a domestic terminal at SFO? You can still use the International Terminal storage: SFO's AirTrain connects all terminals and the BART station.",
+  "Oversize gear like bikes, surfboards, skis and dog kennels can be stored at SFO's Airport Travel Agency; bicycles are listed at $40 for 24 hours (as listed on Dec 9, 2026).",
+  "Amtrak's Emeryville station lists bag storage at $20 per item with a ticket or $30 for the general public per 24 hours (as listed on Dec 9, 2026); it is across the Bay, so it mainly helps rail travelers."
+ ],
+ "faqs": [
+  {
+   "q": "Does SFO have luggage storage?",
+   "a": "Yes. SFO says baggage storage is available only at the Airport Travel Agency on the Departures/Ticketing Level of the International Terminal, near Gates G1–G14, open daily 6:00 a.m. to 11:00 p.m. No reservation is needed (checked December 9, 2026)."
+  },
+  {
+   "q": "How much is luggage storage at SFO?",
+   "a": "The Airport Travel Agency lists per-piece rates from $7 per hour or $15 per 24 hours for a laptop bag up to $10 per hour or $35 per 24 hours for a 29-inch suitcase, as listed on December 9, 2026. SFO's FAQ says items stored under 24 hours are charged the 24-hour rate, so ask when you drop off."
+  },
+  {
+   "q": "Is there Amtrak luggage storage in San Francisco?",
+   "a": "Amtrak trains stop at Emeryville, its closest train station to San Francisco, which lists bag storage ($20 per item with a ticket, $30 for the general public, per 24 hours as listed on December 9, 2026). Amtrak Connection buses run from Emeryville to downtown San Francisco."
+  }
+ ]
+}
