@@ -1,0 +1,168 @@
+{
+ "city": "Seattle",
+ "state": "WA",
+ "stateName": "Washington",
+ "citySlug": "seattle",
+ "lastUpdated": "2026-12-10",
+ "metaDescription": "Luggage storage in Seattle: Amtrak bag storage at King Street Station ($20–$30 per item per 24 hours), Smarte Carte at SEA airport baggage claim, and $6 same-day storage at the Pier 66 and Pier 91 cruise terminals, as listed on Dec 10, 2026.",
+ "intro": "Seattle has three kinds of official luggage storage. Downtown, Amtrak's King Street Station lists fee-based bag storage for train passengers and the general public, with the station open 6:00 AM to 11:00 PM. At the airport, Smarte Carte runs baggage storage on the SEA baggage claim level between Carousels 9 and 10. On cruise days, the Port of Seattle lists $6 same-day bag storage at both cruise terminals, Pier 66 and Pier 91. For other neighborhoods, an app-booked drop-off shop is usually the closer option.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — King Street Station",
+   "website": "https://www.amtrak.com/stations/sea",
+   "address": {
+    "street": "303 South Jackson Street",
+    "locality": "Seattle",
+    "region": "WA",
+    "postalCode": "98104-2868"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room, ticket office and checked baggage service daily 6:00 AM–11:00 PM (per station page); bag storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on Dec 10, 2026."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room by Pioneer Square and the Chinatown-International District; the station page lists \"Bag storage (with Fee)\" and checked baggage storage"
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page also lists bike boxes, ski bags and shipping boxes for sale and free Red Cap baggage help.",
+   "sources": [
+    {
+     "label": "Amtrak Seattle King Street station page",
+     "url": "https://www.amtrak.com/stations/sea"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Smarte Carte Baggage Storage — Seattle-Tacoma International Airport (SEA)",
+   "website": "https://smartecarte.com/seattle-tacoma/",
+   "locationNote": "Seattle-Tacoma International Airport (SEA), Baggage Claim level between Carousels 9 and 10",
+   "phone": "(206) 248-3645",
+   "hours": "Daily 7:00 a.m.–10:00 p.m., closed for lunch 11:30 a.m.–12:00 p.m. and 6:00–6:30 p.m. (per the airport and Smarte Carte pages)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Smarte Carte's SEA page lists luggage at Small under 22\" $20, Medium 23\"–27\" $25, Large 28\"–30\" $30, Oversize 31\"–33\" $35 and Extra large over 34\" $40, and storage of bicycles $125, golf clubs $80, skis $100, oversize items $75 and surfboards $125, as listed on Dec 10, 2026. The page does not say how long each price covers, so ask at the counter."
+    },
+    {
+     "label": "Reservations",
+     "value": "Not needed; first-come, first-served (per the airport page)"
+    },
+    {
+     "label": "Also stores",
+     "value": "Frozen and refrigerated items, car keys and documents, for a few hours, days or weeks (per the airport and Smarte Carte pages)"
+    },
+    {
+     "label": "Security",
+     "value": "Smarte Carte says TSA requires all bags to be searched before storage; bring ID"
+    }
+   ],
+   "notes": "The airport's baggage services page names Smarte Carte as SEA's baggage storage operator. The shop also sells boxes, tape, locks and pet kennels.",
+   "sources": [
+    {
+     "label": "SEA Airport baggage services page",
+     "url": "https://www.portseattle.org/sea/customer-services-amenities/baggage-services"
+    },
+    {
+     "label": "Smarte Carte Seattle-Tacoma page (hours, prices)",
+     "url": "https://smartecarte.com/seattle-tacoma/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Same-day luggage storage — Bell Street Cruise Terminal (Pier 66)",
+   "website": "https://www.portseattle.org/places/bell-street-cruise-terminal-pier-66",
+   "address": {
+    "street": "2225 Alaskan Way",
+    "locality": "Seattle",
+    "region": "WA",
+    "postalCode": "98121"
+   },
+   "hours": "Same-day storage; bags must be picked up by 3 p.m. to avoid a late fee (per the Port of Seattle page)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$6 per bag, as listed on Dec 10, 2026 (Port of Seattle page)"
+    },
+    {
+     "label": "Where",
+     "value": "Crew Center at the south end of the cruise terminal building (per the Port page)"
+    },
+    {
+     "label": "Early drop-off",
+     "value": "Embarking Norwegian Bliss, Joy or Encore guests can drop checked luggage from 8:00 a.m. on embarkation day and return by 2 p.m. (per the Port page)"
+    }
+   ],
+   "notes": "Meant for cruise-day travelers at the downtown waterfront terminal used by Norwegian and Oceania, a walk from Pike Place Market.",
+   "sources": [
+    {
+     "label": "Port of Seattle Pier 66 terminal page",
+     "url": "https://www.portseattle.org/places/bell-street-cruise-terminal-pier-66"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Same-day luggage storage — Smith Cove Cruise Terminal (Pier 91)",
+   "website": "https://www.portseattle.org/places/smith-cove-cruise-terminal-pier-91",
+   "address": {
+    "street": "2001 West Garfield Street",
+    "locality": "Seattle",
+    "region": "WA",
+    "postalCode": "98119"
+   },
+   "hours": "Same-day storage; bags must be picked up by 3 p.m. to avoid a late fee (per the Port of Seattle page)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$6 per bag, as listed on Dec 10, 2026 (Port of Seattle page)"
+    },
+    {
+     "label": "Where",
+     "value": "Crew Center at the north of the Ground Transportation Center (per the Port page)"
+    }
+   ],
+   "notes": "Meant for cruise-day travelers at Seattle's larger cruise terminal, home port for Carnival, Celebrity, Cunard, Holland America, MSC, Princess, Royal Caribbean and Virgin Voyages (per the Port page).",
+   "sources": [
+    {
+     "label": "Port of Seattle Pier 91 terminal page",
+     "url": "https://www.portseattle.org/places/smith-cove-cruise-terminal-pier-91"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ],
+ "tips": [
+  "King Street Station is the most central official option: Amtrak lists bag storage at $20 per item with a ticket or $30 for the general public per 24 hours (as listed on Dec 10, 2026), and the station is open 6:00 AM–11:00 PM.",
+  "SEA's Smarte Carte counter closes for two half-hour breaks (11:30 a.m.–12:00 p.m. and 6:00–6:30 p.m.) and for the night at 10 p.m., so time your pickup around those (checked Dec 10, 2026).",
+  "Cruising on a turnaround day? Both cruise terminals list same-day storage for $6 a bag; pick up by 3 p.m. to avoid a late fee.",
+  "Smarte Carte at SEA can also hold frozen and refrigerated items, car keys and documents (per the airport page)."
+ ],
+ "faqs": [
+  {
+   "q": "Does Seattle-Tacoma airport have luggage storage?",
+   "a": "Yes. The airport's baggage services page lists Smarte Carte Baggage Storage on the Baggage Claim level between Carousels 9 and 10, open 7 a.m. to 10 p.m. daily with short breaks at 11:30 a.m. and 6 p.m. No reservation is needed (checked December 10, 2026)."
+  },
+  {
+   "q": "Can I store luggage at King Street Station in Seattle?",
+   "a": "Yes. Amtrak's King Street Station page lists bag storage with a fee. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 for the general public, as listed on December 10, 2026."
+  },
+  {
+   "q": "Where can I store bags before or after a Seattle cruise?",
+   "a": "The Port of Seattle lists same-day luggage storage at Pier 66 (Bell Street) and Pier 91 (Smith Cove) for $6 per bag, as listed on December 10, 2026. Bags must be picked up by 3 p.m. to avoid a late fee."
+  }
+ ]
+}
