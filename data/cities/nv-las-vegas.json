@@ -1,0 +1,81 @@
+{
+ "city": "Las Vegas",
+ "state": "NV",
+ "stateName": "Nevada",
+ "citySlug": "las-vegas",
+ "lastUpdated": "2026-12-11",
+ "metaDescription": "Luggage storage in Las Vegas: Bags To Go on Dean Martin Dr. near the Strip ($10 per bag per day, drop-off 9 am–4 pm), and what Harry Reid airport (LAS) does and does not offer, as listed on Dec 11, 2026.",
+ "intro": "Las Vegas has one official walk-in luggage storage option we could verify. Bags To Go runs an off-airport storage facility at 4057 Dean Martin Dr., just west of the Strip, at $10 per bag per calendar day (drop-off 9 am to 4 pm, pick-up until 9 pm). Harry Reid International Airport (LAS) does not list luggage storage or lockers on its services and amenities pages. For other neighborhoods, an app-booked drop-off shop is usually the closer option.",
+ "listings": [
+  {
+   "name": "Bags To Go — Las Vegas baggage storage",
+   "website": "https://bagstogo.net/nevada/product/las-vegas-baggage-storage/",
+   "address": {
+    "street": "4057 Dean Martin Dr.",
+    "locality": "Las Vegas",
+    "region": "NV",
+    "postalCode": "89103"
+   },
+   "phone": "702-261-7700",
+   "hours": "Drop-off daily 9 am–4 pm; pick-up daily 9 am–9 pm (per Bags To Go). Phone questions Mon–Fri 9 am–4 pm; call for holiday hours",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$10.00 per bag per calendar day, maximum 30 days of storage, as listed on Dec 11, 2026 (Bags To Go Las Vegas page)"
+    },
+    {
+     "label": "Where",
+     "value": "Off-airport facility on Dean Martin Dr., which Bags To Go describes as less than 5 minutes from the Strip"
+    },
+    {
+     "label": "Booking",
+     "value": "Buy at the facility or online, choosing a drop-off and pick-up time window (per Bags To Go)"
+    },
+    {
+     "label": "What you need",
+     "value": "Valid ID and proof of travel within the requested storage time (per the Bags To Go FAQ)"
+    },
+    {
+     "label": "Also offers",
+     "value": "Luggage wrapping for $15 a bag, as listed on Dec 11, 2026 (per the FAQ)"
+    }
+   ],
+   "notes": "Bags To Go calls itself a trusted partner of Harry Reid International Airport, but the Las Vegas storage is off-airport, not in the terminals. It says the facility is climate controlled. Drop-off closes at 4 pm, so plan a morning or early-afternoon drop.",
+   "sources": [
+    {
+     "label": "Bags To Go Las Vegas baggage storage page (address, price, hours)",
+     "url": "https://bagstogo.net/nevada/product/las-vegas-baggage-storage/"
+    },
+    {
+     "label": "Bags To Go baggage storage page",
+     "url": "https://bagstogo.net/baggage-storage/"
+    },
+    {
+     "label": "Bags To Go FAQ",
+     "url": "https://bagstogo.net/faq/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  }
+ ],
+ "tips": [
+  "Harry Reid International Airport's airport services and amenities pages list no luggage storage or lockers (checked Dec 11, 2026), so plan storage before you land.",
+  "Bags To Go drop-off ends at 4 pm daily, while pick-up runs until 9 pm; call 702-261-7700 for holiday hours (per Bags To Go, checked Dec 11, 2026).",
+  "Flying out late? The airport's Curbside Concierge flyer lists complimentary airline bag check-in at the Airport Rent-A-Car Center daily from 4 a.m. to 2:30 p.m. for participating airlines; airline bag fees still apply. This is check-in for your flight, not storage.",
+  "Staying at a hotel? Ask the bell desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Does the Las Vegas airport have luggage storage?",
+   "a": "Harry Reid International Airport (LAS) does not list luggage storage or lockers on its airport services or amenities pages (checked December 11, 2026). Bags To Go, which calls itself an airport partner, runs off-airport storage at 4057 Dean Martin Dr."
+  },
+  {
+   "q": "How much does luggage storage cost in Las Vegas?",
+   "a": "Bags To Go lists $10.00 per bag per calendar day, for up to 30 days, as listed on December 11, 2026. Bring a valid ID and proof of travel."
+  },
+  {
+   "q": "What are Bags To Go's hours in Las Vegas?",
+   "a": "Drop-off is daily 9 am to 4 pm and pick-up is daily 9 am to 9 pm, per Bags To Go (checked December 11, 2026). Call 702-261-7700 for holiday hours."
+  }
+ ]
+}
