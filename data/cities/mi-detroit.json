@@ -1,0 +1,107 @@
+{
+ "city": "Detroit",
+ "state": "MI",
+ "stateName": "Michigan",
+ "citySlug": "detroit",
+ "lastUpdated": "2026-12-13",
+ "metaDescription": "Luggage storage in Detroit: fee-based Amtrak bag storage at Detroit's New Center station and Dearborn's transit center, and no lockers at DTW airport, checked Dec 13, 2026.",
+ "intro": "Official luggage storage around Detroit is limited to Amtrak. Amtrak lists fee-based bag storage at its staffed Detroit station in New Center (open 6:00 AM to 10:00 PM) and at the John D. Dingell Transit Center in Dearborn, next to The Henry Ford. Detroit Metro Airport (DTW) says it has no lockers. Downtown, by the stadiums or near hotels, an app-booked drop-off shop is usually the closer option.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Detroit Station (New Center)",
+   "website": "https://www.amtrak.com/stations/det",
+   "address": {
+    "street": "11 West Baltimore Avenue",
+    "locality": "Detroit",
+    "region": "MI",
+    "postalCode": "48202"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room, ticket office and passenger assistance daily 6:00 AM–10:00 PM (per Amtrak's station listing); bag storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station listing says \"Bag storage with Fee\"). Amtrak publishes its bag-storage rates on its baggage services page; we could not load that page on Dec 13, 2026, so confirm the price with station staff."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room in New Center, north-west of downtown Detroit and the cultural district"
+    },
+    {
+     "label": "Baggage notes",
+     "value": "No checked baggage service or checked baggage storage; carry-on bags only on trains (per Amtrak's station listing)"
+    }
+   ],
+   "notes": "Amtrak's station listing shows \"Bag storage with Fee\" and shipping boxes for sale. Amtrak says temporary bag storage is open to Amtrak customers with a ticket and to the general public with photo ID.",
+   "sources": [
+    {
+     "label": "Amtrak Great American Stations: Detroit, MI (DET)",
+     "url": "https://www.greatamericanstations.com/stations/detroit-mi-det/"
+    },
+    {
+     "label": "Amtrak at-station baggage services",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Amtrak bag storage — Dearborn (John D. Dingell Transit Center)",
+   "website": "https://www.amtrak.com/stations/der",
+   "address": {
+    "street": "21201 Michigan Avenue",
+    "locality": "Dearborn",
+    "region": "MI",
+    "postalCode": "48124"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room daily 6:00 AM–9:30 PM (per Amtrak's station listing); bag storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station listing says \"Bag storage with Fee\"). Amtrak publishes its bag-storage rates on its baggage services page; we could not load that page on Dec 13, 2026, so confirm the price with station staff."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed transit center with a two-story waiting room, next to The Henry Ford museum and Greenfield Village"
+    },
+    {
+     "label": "Baggage notes",
+     "value": "No checked baggage service or checked baggage storage; ski bags and shipping boxes for sale (per Amtrak's station listing)"
+    }
+   ],
+   "notes": "Handy for a day at The Henry Ford: the station includes an entrance to the museum, per Amtrak's station history.",
+   "sources": [
+    {
+     "label": "Amtrak Great American Stations: Dearborn, MI (DER)",
+     "url": "https://www.greatamericanstations.com/stations/dearborn-mi-der/"
+    },
+    {
+     "label": "Amtrak at-station baggage services",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ],
+ "tips": [
+  "Detroit Metro Airport (DTW) has no luggage storage: its FAQ says there are no lockers and all personal items must travel with you (checked Dec 13, 2026).",
+  "Detroit's Amtrak station is in New Center, north-west of downtown; the station is open 6:00 AM–10:00 PM daily, so plan to collect bags before 10 PM.",
+  "Visiting The Henry Ford? The Dearborn Amtrak station next door lists fee-based bag storage and is open 6:00 AM–9:30 PM.",
+  "Amtrak's Royal Oak station lists no bag storage (checked Dec 13, 2026)."
+ ],
+ "faqs": [
+  {
+   "q": "Does Detroit Metro Airport have luggage storage?",
+   "a": "No. DTW's FAQ says the airport has no lockers and all personal items must travel with you (checked December 13, 2026)."
+  },
+  {
+   "q": "Can I store luggage at the Detroit Amtrak station?",
+   "a": "Yes. Amtrak's listing for Detroit station (11 West Baltimore Avenue) shows bag storage with a fee; the station is open 6:00 AM to 10:00 PM daily. Amtrak offers temporary bag storage to ticketed customers and to the general public with photo ID. Confirm the current price with station staff."
+  },
+  {
+   "q": "Where else can I leave bags in the Detroit area?",
+   "a": "Amtrak's Dearborn station at the John D. Dingell Transit Center also lists fee-based bag storage. For downtown, Midtown or hotel areas, an app-booked storage shop is usually closer."
+  }
+ ]
+}
