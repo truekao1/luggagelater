@@ -1,0 +1,94 @@
+{
+ "city": "New Orleans",
+ "state": "LA",
+ "stateName": "Louisiana",
+ "citySlug": "new-orleans",
+ "lastUpdated": "2026-12-14",
+ "metaDescription": "Luggage storage in New Orleans: Amtrak's fee-based bag storage at Union Passenger Terminal on Loyola Avenue ($20 per item with a ticket, $30 for the public, as listed on 2026-12-14), plus what MSY airport offers.",
+ "intro": "New Orleans has two official options we could confirm. Amtrak's staffed Union Passenger Terminal at 1001 Loyola Avenue, which Amtrak lists near the Rampart-Loyola streetcar line, lists bag storage at a fee per item per 24 hours. At Louis Armstrong New Orleans International Airport (MSY), the airport's amenities page lists bag storage and delivery by Perq Soleil, a paid concierge service booked by phone or email. MSY does not list a walk-up left-luggage counter or public lockers.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — New Orleans Union Passenger Terminal",
+   "website": "https://www.amtrak.com/stations/nol",
+   "address": {
+    "street": "1001 Loyola Avenue",
+    "locality": "New Orleans",
+    "region": "LA",
+    "postalCode": "70113"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists checked baggage service and passenger assistance 6:30 a.m.–10:30 p.m. daily and the waiting room 5:00 a.m.–10:00 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-14."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room; the station page lists \"Bag storage\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page says a storage fee may apply. Amtrak lists the Rampart-Loyola streetcar line among local points of interest.",
+   "sources": [
+    {
+     "label": "Amtrak New Orleans station page",
+     "url": "https://www.amtrak.com/stations/nol"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Perq Soleil bag storage and delivery — New Orleans airport (MSY)",
+   "website": "https://perqsoleil.com/",
+   "locationNote": "Louis Armstrong New Orleans International Airport (MSY), Kenner. A by-booking concierge service, not a walk-up counter; MSY's amenities page lists it under Meet & Greet Services.",
+   "phone": "(202) 573-7705",
+   "hours": "Not listed; book by phone or email",
+   "facts": [
+    {
+     "label": "What it is",
+     "value": "MSY's amenities page says Perq Soleil offers \"safe and secure bag storage and delivery\" for passengers with early arrivals or late departures"
+    },
+    {
+     "label": "Price",
+     "value": "Not published on the MSY page; ask when booking"
+    },
+    {
+     "label": "How to book",
+     "value": "Call (202) 573-7705 or email via the contact listed on the MSY amenities page"
+    }
+   ],
+   "notes": "This is a premium paid concierge service (its main business is meet-and-greet and expedited airport assistance), so expect it to cost more than a station locker room. MSY itself does not run a left-luggage counter.",
+   "sources": [
+    {
+     "label": "MSY amenities page (Meet & Greet Services)",
+     "url": "https://flymsy.com/amenities/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ],
+ "tips": [
+  "Amtrak lists baggage service at New Orleans from 6:30 a.m. to 10:30 p.m., so plan to drop off and collect bags within that window (checked December 14, 2026).",
+  "Active-duty military: MSY's Military Lounge, pre-security on Level 3 Ticketing across from the Alaska Airlines counter, lists luggage storage for active military with a valid military ID. It is open 8 a.m.–8 p.m. Sunday–Thursday and 8 a.m.–4 p.m. Friday–Saturday (per MSY's amenities page).",
+  "Cruise passengers and hotel guests: ask your hotel's bell desk whether it will hold bags after check-out before paying for storage.",
+  "For a day in the French Quarter or Marigny, an app-booked drop-off shop is usually closer than the Amtrak station."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at the Amtrak station in New Orleans?",
+   "a": "Yes. Amtrak's New Orleans Union Passenger Terminal page lists bag storage. Amtrak's rates are $20 per item per 24 hours with a ticket and $30 per item for the general public with photo ID (as listed on December 14, 2026)."
+  },
+  {
+   "q": "Does New Orleans airport (MSY) have luggage storage?",
+   "a": "MSY does not list a walk-up left-luggage counter. Its amenities page lists bag storage and delivery by Perq Soleil, a paid concierge service booked at (202) 573-7705, and luggage storage in the Military Lounge for active military with ID (checked December 14, 2026)."
+  }
+ ]
+}
