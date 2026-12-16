@@ -1,0 +1,64 @@
+{
+ "city": "Minneapolis–St. Paul",
+ "state": "MN",
+ "stateName": "Minnesota",
+ "citySlug": "minneapolis-st-paul",
+ "lastUpdated": "2026-12-15",
+ "metaDescription": "Luggage storage in Minneapolis–St. Paul: Amtrak's fee-based bag storage at St. Paul Union Depot ($20 per item with a ticket, $30 for the public, as listed on 2026-12-15), and what MSP airport offers.",
+ "intro": "The Twin Cities have one official left-luggage option we could confirm. Amtrak's staffed station at Union Depot, 240 Kellogg Boulevard East in downtown St. Paul, lists bag storage for a fee per item per 24 hours, open to both Amtrak customers and the general public. Union Depot is also served by light rail and buses. At Minneapolis–St. Paul International Airport (MSP), the airport says luggage lockers are currently unavailable at both Terminal 1 and Terminal 2. Checked on December 15, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — St. Paul Union Depot",
+   "website": "https://www.amtrak.com/stations/msp",
+   "address": {
+    "street": "240 Kellogg Boulevard East",
+    "locality": "St. Paul",
+    "region": "MN",
+    "postalCode": "55101"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists the waiting room 6:30 a.m.–10:00 p.m. and the ticket office 7:30 a.m.–11:59 p.m. daily (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-15."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room; the station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). Amtrak describes Union Depot as an intermodal center in Lowertown St. Paul served by Amtrak, intercity and local buses and light rail.",
+   "sources": [
+    {
+     "label": "Amtrak St. Paul-Minneapolis station page",
+     "url": "https://www.amtrak.com/stations/msp"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ],
+ "tips": [
+  "MSP airport says lockers for luggage storage are currently unavailable at both Terminal 1 and Terminal 2 (checked December 15, 2026), so don't count on storing bags at the airport.",
+  "Amtrak's St. Paul waiting room is open 6:30 a.m. to 10:00 p.m. daily, so plan to drop off and collect bags within station hours and confirm the storage window with staff.",
+  "Amtrak charges per item for each 24-hour period, so combining small bags into one item can lower the cost."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I store luggage in Minneapolis–St. Paul?",
+   "a": "Amtrak lists fee-based bag storage at its staffed Union Depot station, 240 Kellogg Boulevard East, St. Paul. Amtrak's rates page lists $20 per item per 24 hours with a valid ticket and $30 for the general public with photo ID (as listed on 2026-12-15)."
+  },
+  {
+   "q": "Does MSP airport have luggage storage or lockers?",
+   "a": "No. MSP's extended stay guide says lockers for luggage storage are currently unavailable at both Terminal 1 and Terminal 2 (checked December 15, 2026)."
+  }
+ ]
+}
