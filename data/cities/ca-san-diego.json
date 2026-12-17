@@ -1,0 +1,65 @@
+{
+ "city": "San Diego",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "san-diego",
+ "lastUpdated": "2026-12-16",
+ "metaDescription": "Luggage storage in San Diego: Amtrak's fee-based bag storage at the downtown Santa Fe Depot ($20 per item with a ticket, $30 for the public, as listed on 2026-12-16), and what SAN airport and Old Town station don't offer.",
+ "intro": "San Diego has one official left-luggage option we could confirm. Amtrak's staffed Santa Fe Depot, 1050 Kettner Boulevard downtown, lists bag storage for a fee per item per 24 hours, open to both Amtrak customers and the general public. San Diego International Airport (SAN) lists bike lockers and luggage carts on its services page but no luggage storage, and Amtrak's Old Town station is unstaffed with no bag storage. Checked on December 16, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — San Diego Santa Fe Depot",
+   "website": "https://www.amtrak.com/stations/san",
+   "address": {
+    "street": "1050 Kettner Boulevard",
+    "locality": "San Diego",
+    "region": "CA",
+    "postalCode": "92101-3339"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Amtrak lists the waiting room and ticket office as open daily except 1:00 a.m.–3:00 a.m. (12:00–1:00 a.m. and 3:00 a.m.–11:59 p.m., per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-16."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room; the station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The Santa Fe Depot is the downtown San Diego station, built for the 1915 Panama-California Exposition.",
+   "sources": [
+    {
+     "label": "Amtrak San Diego Santa Fe Depot station page",
+     "url": "https://www.amtrak.com/stations/san"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ],
+ "tips": [
+  "SAN airport's services page lists only bike lockers and luggage carts, with no luggage storage or bag lockers (checked December 16, 2026), so don't count on storing bags at the airport.",
+  "Amtrak's Old Town Transportation Center stop is unstaffed and lists no bag storage; use the downtown Santa Fe Depot instead.",
+  "The Santa Fe Depot waiting room closes from 1:00 to 3:00 a.m., so plan drop-off and pickup around that and confirm the storage window with staff.",
+  "Amtrak charges per item for each 24-hour period, so combining small bags into one item can lower the cost."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I store luggage in San Diego?",
+   "a": "Amtrak lists fee-based bag storage at its staffed Santa Fe Depot, 1050 Kettner Boulevard, downtown San Diego. Amtrak's rates page lists $20 per item per 24 hours with a valid ticket and $30 for the general public with photo ID (as listed on 2026-12-16)."
+  },
+  {
+   "q": "Does San Diego airport have luggage storage or lockers?",
+   "a": "Not that SAN lists. Its services and facilities page shows bike lockers (free with a $25 refundable key deposit) and luggage carts, but no luggage storage (checked December 16, 2026)."
+  }
+ ]
+}
