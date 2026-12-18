@@ -1,0 +1,99 @@
+{
+ "city": "Orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "orlando",
+ "lastUpdated": "2026-12-17",
+ "metaDescription": "Luggage storage in Orlando: Hold My Luggage inside MCO Terminal B Level 1 ($8/bag/day, 9 a.m.–8 p.m.) and Amtrak's staffed Orlando station on Sligh Blvd ($20 with ticket, $30 public), as listed on 2026-12-17.",
+ "intro": "Orlando has two official or direct-operator left-luggage options we could confirm. Inside Orlando International Airport (MCO), Airpass Connections — The Luggage Hub (Hold My Luggage) runs a staffed counter on Terminal B, Level 1 next to Dollar Car Rental, open daily 9:00 a.m. to 8:00 p.m. with no reservation needed. Downtown, Amtrak's staffed Orlando station at 1400 Sligh Boulevard lists fee-based bag storage per 24 hours for both Amtrak passengers and the general public. Checked on December 17, 2026.",
+ "listings": [
+  {
+   "name": "Airpass Connections — The Luggage Hub (Hold My Luggage) at MCO",
+   "website": "https://www.holdmyluggage.com/",
+   "address": {
+    "street": "9401 Jeff Fuqua Blvd, Suite 9703 (Terminal B, Level 1)",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32827"
+   },
+   "phone": "(888) 873-4730",
+   "hours": "Monday–Sunday, 9:00 a.m.–8:00 p.m. (per holdmyluggage.com; holiday hours listed as 9:00 a.m.–5:00 p.m. on Dec 24 & Dec 31, closed Dec 25 & Jan 1)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$8 per bag per day (per holdmyluggage.com bulletin board, as listed on 2026-12-17)"
+    },
+    {
+     "label": "Where",
+     "value": "Inside Orlando International Airport (MCO), Terminal B, Level 1, next to Dollar Car Rental"
+    },
+    {
+     "label": "Reservations & policy",
+     "value": "No reservation needed for same-day or multi-day counter drop-off; no refunds once paid"
+    }
+   ],
+   "notes": "Daily and multi-day storage available at the MCO Terminal B counter. The operator notes it does not offer bag pickup/delivery at Terminal A or B, and Terminal C drop-off/deliveries must be scheduled in advance at (904) 924-4279.",
+   "sources": [
+    {
+     "label": "Airpass Connections — The Luggage Hub (Hold My Luggage) official site",
+     "url": "https://www.holdmyluggage.com/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Amtrak bag storage — Orlando Station (ORL)",
+   "website": "https://www.amtrak.com/stations/orl",
+   "address": {
+    "street": "1400 Sligh Boulevard",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32806-3905"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Station waiting room, ticket office, and checked baggage service open daily 9:15 a.m.–7:00 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-17."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with waiting room south of downtown Orlando; station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). Free same-day and overnight parking is listed on the station page, though spaces are not guaranteed.",
+   "sources": [
+    {
+     "label": "Amtrak Orlando (ORL) station page",
+     "url": "https://www.amtrak.com/stations/orl"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ],
+ "tips": [
+  "If you are flying through MCO, the Hold My Luggage counter on Terminal B, Level 1 (next to Dollar Car Rental) is $8 per bag per day (as listed on 2026-12-17) and requires no reservation for walk-up drop-off.",
+  "Check holiday hours at Hold My Luggage: it lists 9:00 a.m.–5:00 p.m. on Christmas Eve and New Year's Eve, and closed on Christmas Day and New Year's Day.",
+  "Amtrak's Orlando station closes at 7:00 p.m. daily, so plan pickup well before evening.",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-17), so combining small bags into one piece can save money."
+ ],
+ "faqs": [
+  {
+   "q": "Does Orlando International Airport (MCO) have luggage storage?",
+   "a": "Yes. Airpass Connections — The Luggage Hub (Hold My Luggage) operates a staffed counter inside MCO on Terminal B, Level 1, next to Dollar Car Rental, open daily 9:00 a.m.–8:00 p.m. at $8 per bag per day (as listed on 2026-12-17)."
+  },
+  {
+   "q": "Where can I store luggage near downtown Orlando?",
+   "a": "Amtrak's staffed Orlando station at 1400 Sligh Boulevard lists fee-based bag storage: $20 per item per 24 hours for Amtrak customers with a valid ticket, or $30 per item for the general public with photo ID (as listed on 2026-12-17). The station is open daily 9:15 a.m.–7:00 p.m."
+  }
+ ]
+}
