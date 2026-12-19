@@ -1,0 +1,103 @@
+{
+ "city": "Denver",
+ "state": "CO",
+ "stateName": "Colorado",
+ "citySlug": "denver",
+ "lastUpdated": "2026-12-18",
+ "metaDescription": "Luggage storage in Denver: Amtrak's bag storage at Denver Union Station, 1701 Wynkoop Street ($20 with ticket, $30 public per item per 24 hours), and LUGDEN's mobile bag check across from Union Station, as listed on 2026-12-18.",
+ "intro": "Downtown Denver's left-luggage options we could confirm are both at Union Station in LoDo. Amtrak's staffed Denver Union Station at 1701 Wynkoop Street lists bag storage, open to Amtrak customers and the general public for a fee per item per 24 hours. Across the street at 17th and Wynkoop, the independent operator LUGDEN runs a mobile bag check van with hourly, daily, overnight, and weekly rates. Checked on December 18, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Denver Union Station (DEN)",
+   "website": "https://www.amtrak.com/stations/den",
+   "address": {
+    "street": "1701 Wynkoop Street",
+    "locality": "Denver",
+    "region": "CO",
+    "postalCode": "80202"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Station waiting room open daily 6:30 a.m.–10:00 p.m.; ticket office and passenger assistance daily 6:30 a.m.–9:30 p.m. (per station page); storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's baggage services page lists $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-18."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with waiting room in Lower Downtown (LoDo); the station page lists \"Bag storage\", \"Checked baggage service available\", and \"Checked baggage storage available\""
+    },
+    {
+     "label": "Who can use it",
+     "value": "Amtrak customers and the general public, per Amtrak's baggage services page"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page says station parking is not available, and ski bags and bike boxes are for sale.",
+   "sources": [
+    {
+     "label": "Amtrak Denver Union Station page",
+     "url": "https://www.amtrak.com/stations/den"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "LUGDEN mobile bag check — across from Denver Union Station",
+   "website": "https://www.lugden.com/",
+   "address": {
+    "street": "1689 Wynkoop Street (corporate office; mobile bag check at the corner of 17th St and Wynkoop St)",
+    "locality": "Denver",
+    "region": "CO",
+    "postalCode": "80202"
+   },
+   "phone": "(303) 747-5600",
+   "hours": "Regular hours 9 a.m.–6 p.m.; after hours available by appointment; available 24 hours with a reservation. The homepage says closed Tuesday and Wednesday, while the directions page says 9 a.m.–6 p.m. every day, so call to confirm (per lugden.com)",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "$3 per bag hourly, $10 per bag per day, $10 per bag overnight, $50 per bag per week; a minimum fee may apply for after-hours pickup (per lugden.com, as listed on 2026-12-18)"
+    },
+    {
+     "label": "Where",
+     "value": "LUGDEN mobile bag check van directly across the street from the front of Denver Union Station, at 17th St and Wynkoop St"
+    },
+    {
+     "label": "Booking",
+     "value": "Online reservations, phone, or walk-up check-in; the operator says it is always staffed and fully insured, and offers downtown pickup by phone"
+    }
+   ],
+   "notes": "Independent operator, not affiliated with Amtrak. Also rents portable battery packs ($5 per day, $20 deposit, per lugden.com).",
+   "sources": [
+    {
+     "label": "LUGDEN official site (hours, rates, location)",
+     "url": "https://www.lugden.com/"
+    },
+    {
+     "label": "LUGDEN directions page",
+     "url": "https://www.lugden.com/directions-luggage-storage-denver/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ],
+ "tips": [
+  "Denver International Airport (DEN)'s Passenger Services and Amenities page does not list luggage storage or bag lockers (checked December 18, 2026), so plan to store bags downtown rather than at the airport.",
+  "LUGDEN's site gives conflicting days of operation (the homepage says closed Tuesday and Wednesday; the directions page says every day), so call (303) 747-5600 before going on those days.",
+  "Amtrak's Denver Union Station waiting room is open 6:30 a.m.–10:00 p.m. daily, so plan drop-off and pickup within station hours and confirm the storage window with staff.",
+  "Amtrak charges per item for each 24-hour period, so combining small bags into one item can lower the cost."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I store luggage in downtown Denver?",
+   "a": "At Denver Union Station, 1701 Wynkoop Street, Amtrak lists bag storage at $20 per item per 24 hours with a valid ticket and $30 for the general public with photo ID (as listed on 2026-12-18). Across the street, LUGDEN's mobile bag check lists $10 per bag per day or overnight (as listed on 2026-12-18)."
+  },
+  {
+   "q": "Does Denver International Airport (DEN) have luggage storage?",
+   "a": "DEN's Passenger Services and Amenities page does not list luggage storage or lockers (checked December 18, 2026). Downtown, Amtrak Union Station and LUGDEN across from it both offer bag storage."
+  }
+ ]
+}
