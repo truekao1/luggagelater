@@ -1,0 +1,70 @@
+{
+ "city": "Phoenix",
+ "state": "AZ",
+ "stateName": "Arizona",
+ "citySlug": "phoenix",
+ "lastUpdated": "2026-12-19",
+ "metaDescription": "Luggage storage in Phoenix: Amtrak lists free bag storage at its staffed Maricopa station, which serves the greater Phoenix metro, while Amtrak's Phoenix stop and Phoenix Sky Harbor's services pages list no bag storage.",
+ "intro": "Phoenix has few official left-luggage options we could confirm. Amtrak's Phoenix stop at the Greyhound Station, 2115 East Buckeye Road, is unstaffed and lists no bag storage. The nearest staffed Amtrak station, Maricopa at 44605 West Mercado Street, serves the greater Phoenix metropolitan area, and its station page lists \"Bag storage (Free)\". Phoenix Sky Harbor International Airport's services pages list Early Bag Check, which checks bags with participating airlines before a flight, but no luggage storage. Checked on December 19, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Maricopa station (MRC), serving the greater Phoenix metro",
+   "website": "https://www.amtrak.com/stations/mrc",
+   "address": {
+    "street": "44605 West Mercado Street",
+    "locality": "Maricopa",
+    "region": "AZ",
+    "postalCode": "85138"
+   },
+   "phone": "(800) 872-7245 (Amtrak)",
+   "hours": "Station hours vary by day and are split around train times (per station page): Mon and Thu 4:30 a.m.–10:30 a.m. and 6:30 p.m.–11:00 p.m.; Tue and Wed 6:30 p.m.–11:00 p.m.; Fri 6:30 a.m.–11:00 a.m.; Sat 4:30 a.m.–10:30 a.m.; Sun 6:30 a.m.–11:00 a.m. and 6:30 p.m.–11:00 p.m. Storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "The Maricopa station page lists \"Bag storage (Free)\". Amtrak's general baggage services page lists temporary bag storage rates of $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-19, so confirm the fee with station staff"
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room in Maricopa, AZ; Amtrak says the station serves the greater Phoenix metropolitan area"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service available; free baggage carts; bike boxes and shipping boxes for sale (per station page)"
+    }
+   ],
+   "notes": "Maricopa is well south of central Phoenix, so it is mainly useful for travelers already using Amtrak there. Items stored longer than 24 hours would be charged again at the start of each additional 24-hour period if a fee applies (per Amtrak's baggage services page).",
+   "sources": [
+    {
+     "label": "Amtrak Maricopa, AZ station page",
+     "url": "https://www.amtrak.com/stations/mrc"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ],
+ "tips": [
+  "Amtrak's Phoenix stop (Greyhound Station, 2115 East Buckeye Road) is listed as an unstaffed station with \"No bag storage\" and \"No checked baggage storage\" (checked December 19, 2026).",
+  "Phoenix Sky Harbor's Services and Amenities pages do not list luggage storage or lockers (checked December 19, 2026). Early Bag Check at the Rental Car Center and East Economy Parking is free airline check-in for domestic passengers on select airlines, open daily 5 a.m.–5 p.m., and bags must be checked no more than four hours before departure; it is not luggage storage.",
+  "Maricopa station hours are short and split around train times, with Tuesday and Wednesday open only 6:30 p.m.–11:00 p.m., so plan drop-off and pickup within station hours.",
+  "Local mobile luggage pickup and delivery services operate in the Phoenix–Scottsdale area, but they are not drop-off storefronts; book directly with the operator if you use one.",
+  "Staying at a hotel? Ask the bell desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I store luggage near Phoenix?",
+   "a": "Amtrak's staffed Maricopa station, 44605 West Mercado Street, serves the greater Phoenix metropolitan area and lists \"Bag storage (Free)\" (checked December 19, 2026). Its station hours vary by day, so confirm with station staff."
+  },
+  {
+   "q": "Does Phoenix Sky Harbor airport (PHX) have luggage storage?",
+   "a": "Phoenix Sky Harbor's Services and Amenities pages do not list luggage storage or lockers (checked December 19, 2026). Early Bag Check lets domestic passengers on select airlines check bags before entering the terminal, but it is airline check-in, not storage."
+  },
+  {
+   "q": "Can I store bags at Amtrak's Phoenix station?",
+   "a": "No. Amtrak's Phoenix stop at the Greyhound Station is unstaffed and lists no bag storage (checked December 19, 2026)."
+  }
+ ]
+}
