@@ -1,0 +1,141 @@
+{
+ "city": "Tampa",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "tampa",
+ "lastUpdated": "2026-12-20",
+ "metaDescription": "Luggage storage in Tampa: Tampa International Airport (TPA) has no luggage storage, but the Tampa Airport Marriott sells day passes that list luggage storage (from $55), and Amtrak's Tampa Union Station lists bag storage with a fee, as listed on 2026-12-20.",
+ "intro": "Tampa International Airport (TPA) says it does not offer luggage storage. Its FAQ points travelers to day passes at the Tampa Airport Marriott, which also include luggage storage, sold through ResortPass. Downtown, Amtrak's Tampa Union Station lists bag storage with a fee, though station services have temporarily moved to a trailer next to the historic depot during renovations. Cruise passengers should know that Port Tampa Bay says there is no place to store baggage at its cruise terminals. Checked on December 20, 2026.",
+ "listings": [
+  {
+   "name": "Day pass with luggage storage — Tampa Airport Marriott (TPA)",
+   "website": "https://www.resortpass.com/hotels/tampa-airport-marriott",
+   "address": {
+    "street": "4200 George J Bean Parkway",
+    "locality": "Tampa",
+    "region": "FL",
+    "postalCode": "33607"
+   },
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Day Pass from $55, as listed on ResortPass on 2026-12-20"
+    },
+    {
+     "label": "Where",
+     "value": "Tampa Airport Marriott, which ResortPass describes as having seamless access to the airport terminals; the listing's amenities include Luggage Storage"
+    },
+    {
+     "label": "How to book",
+     "value": "TPA's FAQ says the Tampa Airport Marriott offers day passes for sale through ResortPass that also include luggage storage; check in at the front desk with your confirmation and a photo ID (per ResortPass)"
+    }
+   ],
+   "notes": "This is the option TPA's own FAQ names for luggage storage. The day pass is sold as a pool and fitness day pass, and ResortPass lists pool hours of daily 9:00am - 6:00pm; bag storage hours are not stated separately, so confirm drop-off and pickup times when booking.",
+   "sources": [
+    {
+     "label": "Tampa International Airport FAQ (Does TPA offer luggage storage?)",
+     "url": "https://www.tampaairport.com/about-us/airport-faq"
+    },
+    {
+     "label": "ResortPass: Tampa Airport Marriott day passes",
+     "url": "https://www.resortpass.com/hotels/tampa-airport-marriott"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Amtrak bag storage — Tampa Union Station (TPA)",
+   "website": "https://www.amtrak.com/stations/tpa",
+   "address": {
+    "street": "601 North Nebraska Avenue (temporarily in trailer next door)",
+    "locality": "Tampa",
+    "region": "FL",
+    "postalCode": "33602-3555"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room, ticket office, and checked baggage service daily 09:00 am - 06:00 pm (per Amtrak's station listing); bag storage hours are not listed separately, so confirm with station staff",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station listing says \"Bag storage with Fee\"). Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-20."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room on the northeast end of downtown Tampa; the address notes \"Temporarily in trailer next door\" during renovations"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service and checked baggage storage available; baggage carts available; bike boxes and shipping boxes for sale (per Amtrak's station listing)"
+    }
+   ],
+   "notes": "Amtrak's station listing says that effective March 16, 2026, station services temporarily moved to a trailer northwest of the historic depot due to building renovations, and that the station is temporarily cashless during the renovation. Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page).",
+   "sources": [
+    {
+     "label": "Amtrak Great American Stations: Tampa, FL – Union Station (TPA)",
+     "url": "https://www.greatamericanstations.com/stations/tampa-fl-tpa/"
+    },
+    {
+     "label": "Amtrak Tampa (TPA) station page",
+     "url": "https://www.amtrak.com/stations/tpa"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Florida Aquarium luggage storage for cruise guests (Channelside)",
+   "website": "https://www.porttb.com/cruise/terminal-guide/",
+   "address": {
+    "street": "701 Channelside Drive",
+    "locality": "Tampa",
+    "region": "FL"
+   },
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Free with the purchase of a discounted admission ticket (per Port Tampa Bay terminal guide, checked on 2026-12-20)"
+    },
+    {
+     "label": "Where",
+     "value": "The Florida Aquarium, adjacent to Port Tampa Bay cruise Terminal 2"
+    },
+    {
+     "label": "Who it is for",
+     "value": "Cruise passengers; Port Tampa Bay names it as the alternative because its cruise terminals have no baggage storage"
+    }
+   ],
+   "notes": "Listed by Port Tampa Bay's official terminal guide. Aquarium hours and the discounted ticket price are not stated on the port page, so confirm with the aquarium before relying on it.",
+   "sources": [
+    {
+     "label": "Port Tampa Bay Terminal Guide (luggage storage FAQ)",
+     "url": "https://www.porttb.com/cruise/terminal-guide/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ],
+ "tips": [
+  "TPA's FAQ answers \"Does TPA offer luggage storage?\" with \"TPA does not offer luggage storage\" and points to Tampa Airport Marriott day passes sold through ResortPass that also include luggage storage (checked December 20, 2026).",
+  "Amtrak Tampa Union Station is open 9:00 am - 6:00 pm daily, so plan to collect bags before 6 PM. During renovations, station services are in a trailer next to the historic depot and the station is temporarily cashless.",
+  "Port Tampa Bay says that because of security restrictions there is no place to store baggage for early arrivals on or before cruise days at any of its cruise terminals (checked December 20, 2026).",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-20), so combining small bags into one piece can save money.",
+  "Staying at a hotel? Ask the bell desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Does Tampa International Airport (TPA) have luggage storage?",
+   "a": "No. TPA's FAQ says \"TPA does not offer luggage storage,\" but notes that the Tampa Airport Marriott offers day passes for sale through ResortPass that also include luggage storage (checked December 20, 2026). ResortPass listed the day pass from $55 on 2026-12-20."
+  },
+  {
+   "q": "Can I store luggage at Amtrak's Tampa Union Station?",
+   "a": "Amtrak's station listing for Tampa Union Station, 601 North Nebraska Avenue, shows \"Bag storage with Fee.\" Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-20. The station is open daily 9:00 am - 6:00 pm, and services are temporarily in a trailer next door during renovations."
+  },
+  {
+   "q": "Is there luggage storage at the Tampa cruise terminals?",
+   "a": "No. Port Tampa Bay says there is no place to store baggage at any of its cruise terminals on or before cruise days. It says the Florida Aquarium, adjacent to Terminal 2 at 701 Channelside Drive, will store luggage for free with the purchase of a discounted admission ticket (checked December 20, 2026)."
+  }
+ ]
+}
