@@ -1,0 +1,69 @@
+{
+ "city": "Baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "citySlug": "baltimore",
+ "lastUpdated": "2026-12-21",
+ "metaDescription": "Luggage storage in Baltimore: Amtrak's Penn Station at 1500 North Charles Street lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-21), and BWI says it has no luggage lockers.",
+ "intro": "Downtown Baltimore's official bag storage is at Amtrak's staffed Penn Station, 1500 North Charles Street, which lists \"Bag storage (with Fee)\" and offers free Red Cap baggage help. BWI Thurgood Marshall Airport says there are no lockers for luggage storage at the airport and suggests asking your airline about early check-in. Checked on December 21, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Baltimore Penn Station (BAL)",
+   "website": "https://www.amtrak.com/stations/bal",
+   "address": {
+    "street": "1500 North Charles Street",
+    "locality": "Baltimore",
+    "region": "MD",
+    "postalCode": "21201-5815"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Checked baggage service daily 6:00 AM - 10:00 PM; ticket office daily 5:10 AM - 9:30 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station page says \"Bag storage (with Fee)\"). Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-21."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room at Baltimore Penn Station, north of downtown near Mt. Vernon"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service and checked baggage storage available (with fee); bike boxes and shipping boxes for sale; no baggage carts; free Red Cap baggage assistance from the information booth in the center of the station (per Amtrak's station page)"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The waiting room is closed daily from 2:00 AM to 3:00 AM.",
+   "sources": [
+    {
+     "label": "Amtrak Baltimore, MD – Penn Station (BAL) station page",
+     "url": "https://www.amtrak.com/stations/bal"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ],
+ "tips": [
+  "BWI Thurgood Marshall Airport: the airport's customer service page says \"There are no lockers at BWI Marshall Airport for luggage storage\" and suggests contacting your airline to ask about early luggage check-in (checked December 21, 2026).",
+  "The Walters Art Museum requires bags, parcels, or items larger than 11 × 15 × 6 in., including luggage, to be stored in a complimentary locker during your visit (per its visitor policy, checked December 21, 2026); this is for museum visitors, not all-day storage.",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-21), so combining small bags into one piece can save money.",
+  "Staying at a hotel? Ask the bell desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Baltimore Penn Station?",
+   "a": "Amtrak's station page for Baltimore Penn Station, 1500 North Charles Street, lists \"Bag storage (with Fee).\" Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-21. Checked baggage service runs daily 6:00 AM - 10:00 PM; confirm bag storage hours with station staff."
+  },
+  {
+   "q": "Does BWI Airport have luggage storage?",
+   "a": "No. BWI's customer service page says there are no lockers at BWI Marshall Airport for luggage storage and suggests contacting your airline about early luggage check-in (checked December 21, 2026)."
+  },
+  {
+   "q": "Where can I leave bags in downtown Baltimore?",
+   "a": "Amtrak Penn Station's bag storage is the official staffed option listed here. App-booked drop-off shops around downtown and the Inner Harbor are another option; check their own listings for hours and prices."
+  }
+ ]
+}
