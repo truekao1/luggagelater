@@ -1,0 +1,69 @@
+{
+ "city": "Portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "citySlug": "portland",
+ "lastUpdated": "2026-12-22",
+ "metaDescription": "Luggage storage in Portland, OR: Amtrak's Union Station at 800 NW Sixth Avenue lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-22), and PDX says it does not offer luggage storage.",
+ "intro": "Downtown Portland's official bag storage is at Amtrak's staffed Union Station, 800 NW Sixth Avenue, which lists \"Bag storage (with Fee)\" and offers free Red Cap baggage help. Portland International Airport (PDX) says that for security reasons it does not offer luggage storage service. Checked on December 22, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Portland Union Station (PDX)",
+   "website": "https://www.amtrak.com/stations/pdx",
+   "address": {
+    "street": "800 NW Sixth Avenue",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97209-3789"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Checked baggage service daily 7:00 AM - 10:00 PM; station waiting room daily 6:00 AM - 11:00 PM; ticket office daily 6:00 AM - 10:00 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station page says \"Bag storage (with Fee)\"). Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-22."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room at Portland Union Station, in the Old Town/Chinatown area north of downtown"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service and checked baggage storage available; bike boxes, ski bags and shipping boxes for sale; no baggage carts; Amtrak Express shipping not available; free Red Cap baggage assistance (per Amtrak's station page)"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). Amtrak's baggage services page lists Portland among the major stations offering free Red Cap assistance.",
+   "sources": [
+    {
+     "label": "Amtrak Portland, OR – Union Station station page",
+     "url": "https://www.amtrak.com/stations/pdx"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ],
+ "tips": [
+  "PDX airport: the airport's FAQ says \"For security reasons, PDX does not offer luggage storage service\" and points to private companies near the airport (checked December 22, 2026).",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-22), so combining small bags into one piece can save money.",
+  "Amtrak Union Station's waiting room is open daily 6:00 AM - 11:00 PM, and checked baggage service runs daily 7:00 AM - 10:00 PM (per the station page); confirm bag storage hours with station staff.",
+  "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Portland Union Station?",
+   "a": "Amtrak's station page for Portland Union Station, 800 NW Sixth Avenue, lists \"Bag storage (with Fee).\" Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-22. Checked baggage service runs daily 7:00 AM - 10:00 PM; confirm bag storage hours with station staff."
+  },
+  {
+   "q": "Does Portland International Airport (PDX) have luggage storage?",
+   "a": "No. PDX's FAQ says that for security reasons it does not offer luggage storage service (checked December 22, 2026)."
+  },
+  {
+   "q": "Where can I leave bags in downtown Portland?",
+   "a": "Amtrak Union Station's bag storage is the official staffed option listed here. App-booked drop-off shops around downtown are another option; check their own listings for hours and prices."
+  }
+ ]
+}
