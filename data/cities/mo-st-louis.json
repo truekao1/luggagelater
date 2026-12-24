@@ -1,0 +1,69 @@
+{
+ "city": "St. Louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "citySlug": "st-louis",
+ "lastUpdated": "2026-12-23",
+ "metaDescription": "Luggage storage in St. Louis, MO: Amtrak's Gateway Station at 430 South 15th Street lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-23), and STL airport says it provides no lockers or storage.",
+ "intro": "Downtown St. Louis's official bag storage is at Amtrak's staffed Gateway Station in the Gateway Transportation Center, 430 South 15th Street, which lists \"Bag storage (with Fee).\" St. Louis Lambert International Airport (STL) says it is unable to provide any lockers or other storage spaces for belongings. Checked on December 23, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — St. Louis Gateway Station (STL)",
+   "website": "https://www.amtrak.com/stations/stl",
+   "address": {
+    "street": "430 South 15th Street",
+    "locality": "St. Louis",
+    "region": "MO",
+    "postalCode": "63103-2607"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room open 24 hours daily; checked baggage service daily 3:30 AM - 11:30 PM; ticket office daily 3:30 AM - 11:59 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "A fee is charged (the station page says \"Bag storage (with Fee)\"). Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-23."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room at the St. Louis Gateway Transportation Center, an intermodal facility serving Amtrak, light rail, and intercity and local buses, just west of downtown"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service and checked baggage storage available; free baggage carts; bike boxes and shipping boxes for sale; ski bags not available; Amtrak Express shipping not available; baggage assistance provided by station staff (no Red Caps) (per Amtrak's station page)"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page describes St. Louis as an Amtrak station in the Gateway Transportation Center, which opened in 2008.",
+   "sources": [
+    {
+     "label": "Amtrak St. Louis, MO – Gateway Station station page",
+     "url": "https://www.amtrak.com/stations/stl"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ],
+ "tips": [
+  "STL airport: the airport's FAQ answers \"Where can I leave my belongings for a few hours or days?\" with \"For security reasons, personal items are not permitted to be left unattended in the airport. We are unable to provide any lockers or other storage spaces for belongings at this time\" (checked December 23, 2026). The airport's amenities list notes free luggage storage at the USO, but only for military visitors with official ID.",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-23), so combining small bags into one piece can save money.",
+  "Amtrak Gateway Station's waiting room is open 24 hours daily, and checked baggage service runs daily 3:30 AM - 11:30 PM (per the station page); confirm bag storage hours with station staff.",
+  "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at St. Louis Gateway Station?",
+   "a": "Amtrak's station page for St. Louis Gateway Station, 430 South 15th Street, lists \"Bag storage (with Fee).\" Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-23. Checked baggage service runs daily 3:30 AM - 11:30 PM; confirm bag storage hours with station staff."
+  },
+  {
+   "q": "Does St. Louis Lambert International Airport (STL) have luggage storage?",
+   "a": "No. STL's FAQ says that for security reasons personal items are not permitted to be left unattended and that the airport is unable to provide any lockers or other storage spaces for belongings at this time (checked December 23, 2026)."
+  },
+  {
+   "q": "Where can I leave bags in downtown St. Louis?",
+   "a": "Amtrak Gateway Station's bag storage is the official staffed option listed here. App-booked drop-off shops around downtown are another option; check their own listings for hours and prices."
+  }
+ ]
+}
