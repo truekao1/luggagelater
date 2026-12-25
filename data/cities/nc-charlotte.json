@@ -1,0 +1,77 @@
+{
+ "city": "Charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "citySlug": "charlotte",
+ "lastUpdated": "2026-12-24",
+ "metaDescription": "Luggage storage in Charlotte, NC: Amtrak's Charlotte station at 1914 North Tryon Street lists bag storage ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-24).",
+ "intro": "Charlotte's official staffed bag storage listed here is at Amtrak's Charlotte station, 1914 North Tryon Street, northeast of downtown, which lists \"Bag storage.\" Amtrak says a storage fee may apply, and its baggage services page lists temporary bag storage rates. Checked on December 24, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — Charlotte station (CLT)",
+   "website": "https://www.amtrak.com/stations/clt",
+   "address": {
+    "street": "1914 North Tryon Street",
+    "locality": "Charlotte",
+    "region": "NC",
+    "postalCode": "28206"
+   },
+   "phone": "(704) 378-3762 (per NC By Train station page); 1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room open 24 hours daily (per Amtrak's station page). NC By Train lists station hours as 24 hours. Bag storage hours are not listed separately, so confirm with station staff.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's station page lists \"Bag storage\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-24."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room at 1914 North Tryon Street, northeast of downtown in a rail yard (per Amtrak's station page)"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service available; checked baggage storage available; bike boxes for sale; baggage carts available; shipping boxes for sale; ski bags not available; Amtrak Express shipping not available; baggage assistance provided by station staff (per Amtrak's station page)"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). NC By Train lists baggage check as available at Charlotte station and lists bike storage as N/A.",
+   "sources": [
+    {
+     "label": "Amtrak Charlotte, NC station page",
+     "url": "https://www.amtrak.com/stations/clt"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    },
+    {
+     "label": "NC By Train Charlotte (CLT) station page (address, phone, hours)",
+     "url": "https://www.ncbytrain.org/stations/charlotte-clt"
+    },
+    {
+     "label": "Great American Stations: Charlotte, NC (CLT)",
+     "url": "https://www.greatamericanstations.com/stations/charlotte-nc-clt/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ],
+ "tips": [
+  "Charlotte Douglas International Airport (CLT): the airport's Services & Amenities pages checked December 24, 2026 do not list a luggage storage service. CLT's accessibility FAQ answers \"I need assistance with my luggage inside the airport\" by saying Smarte Carte is available for rent for wheeling luggage, which is luggage carts, not storage.",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-24), so combining small bags into one piece can save money.",
+  "Amtrak Charlotte station's waiting room is open 24 hours daily (per the station page); confirm bag storage hours with station staff.",
+  "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at Charlotte's Amtrak station?",
+   "a": "Amtrak's station page for Charlotte, 1914 North Tryon Street, lists \"Bag storage\" and says a storage fee may apply. Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-24. The waiting room is open 24 hours daily; confirm bag storage hours with station staff."
+  },
+  {
+   "q": "Does Charlotte Douglas International Airport (CLT) list luggage storage?",
+   "a": "CLT's Services & Amenities pages checked December 24, 2026 do not list luggage storage. The airport's accessibility FAQ says Smarte Carte is available for rent at CLT for wheeling luggage."
+  },
+  {
+   "q": "Where can I leave bags in Charlotte?",
+   "a": "Amtrak Charlotte station's bag storage is the official staffed option listed here. App-booked drop-off shops around the city are another option; check their own listings for hours and prices."
+  }
+ ]
+}
