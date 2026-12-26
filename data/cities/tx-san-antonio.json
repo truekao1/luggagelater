@@ -1,0 +1,73 @@
+{
+ "city": "San Antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "citySlug": "san-antonio",
+ "lastUpdated": "2026-12-25",
+ "metaDescription": "Luggage storage in San Antonio, TX: Amtrak's San Antonio station at 350 Hoefgen Street lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-25).",
+ "intro": "San Antonio's official staffed bag storage listed here is at Amtrak's San Antonio station, 350 Hoefgen Street, east of downtown next to the former Southern Pacific Sunset Station, which lists \"Bag storage (with Fee).\" Amtrak says a storage fee may apply, and its baggage services page lists temporary bag storage rates. Checked on December 25, 2026.",
+ "listings": [
+  {
+   "name": "Amtrak bag storage — San Antonio station (SAS)",
+   "website": "https://www.amtrak.com/stations/sas",
+   "address": {
+    "street": "350 Hoefgen Street",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78205"
+   },
+   "phone": "1-800-USA-RAIL (Amtrak)",
+   "hours": "Station waiting room and ticket office: daily 12:00 AM - 7:00 AM and 9:00 PM - 11:59 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+   "facts": [
+    {
+     "label": "Price",
+     "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-25."
+    },
+    {
+     "label": "Where",
+     "value": "Staffed station building with a waiting room at 350 Hoefgen Street, adjacent to the former Southern Pacific Sunset Station (per Amtrak's station page)"
+    },
+    {
+     "label": "Other baggage services",
+     "value": "Checked baggage service available; checked baggage storage available; bike boxes for sale; baggage carts available; shipping boxes for sale; ski bags not available; Amtrak Express shipping not available; baggage assistance provided by station staff (per Amtrak's station page)"
+    }
+   ],
+   "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page says station parking is not available. Great American Stations lists the facility as owned by VIA Metropolitan Transit.",
+   "sources": [
+    {
+     "label": "Amtrak San Antonio, TX station page",
+     "url": "https://www.amtrak.com/stations/sas"
+    },
+    {
+     "label": "Amtrak at-station baggage services (rates)",
+     "url": "https://www.amtrak.com/baggage-services"
+    },
+    {
+     "label": "Great American Stations: San Antonio, TX (SAS)",
+     "url": "https://www.greatamericanstations.com/stations/san-antonio-tx-sas/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ],
+ "tips": [
+  "San Antonio International Airport (SAT): the airport's Airport Services page checked December 25, 2026 lists SmarteCarte luggage carts throughout the terminals and curbside, and does not list a luggage storage service or lockers.",
+  "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-25), so combining small bags into one piece can save money.",
+  "Amtrak's San Antonio station page lists waiting room and ticket office hours of 12:00 AM - 7:00 AM and 9:00 PM - 11:59 PM daily; confirm bag storage hours with station staff before you go.",
+  "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+ ],
+ "faqs": [
+  {
+   "q": "Can I store luggage at San Antonio's Amtrak station?",
+   "a": "Amtrak's station page for San Antonio, 350 Hoefgen Street, lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-25. The waiting room and ticket office are listed as open daily 12:00 AM - 7:00 AM and 9:00 PM - 11:59 PM; confirm bag storage hours with station staff."
+  },
+  {
+   "q": "Does San Antonio International Airport (SAT) list luggage storage?",
+   "a": "SAT's Airport Services page checked December 25, 2026 lists SmarteCarte luggage carts throughout the terminals and curbside, which are carts for wheeling luggage, not storage. The page does not list luggage storage or lockers."
+  },
+  {
+   "q": "Where can I leave bags in San Antonio?",
+   "a": "Amtrak San Antonio station's bag storage is the official staffed option listed here. App-booked drop-off shops around the city are another option; check their own listings for hours and prices."
+  }
+ ]
+}
