@@ -1,0 +1,69 @@
+{
+  "city": "Austin",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "austin",
+  "lastUpdated": "2026-12-26",
+  "metaDescription": "Luggage storage in Austin, TX: Amtrak's Austin station at 250 North Lamar Boulevard lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-26).",
+  "intro": "Austin's official staffed bag storage listed here is at Amtrak's Austin station, 250 North Lamar Boulevard, which lists \"Bag storage (with Fee).\" The station is staffed, and its waiting room and ticket office are open daily from 9:00 AM to 9:00 PM. Checked on December 26, 2026.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Austin station (AUS)",
+      "website": "https://www.amtrak.com/stations/aus",
+      "address": {
+        "street": "250 North Lamar Boulevard",
+        "locality": "Austin",
+        "region": "TX",
+        "postalCode": "78703"
+      },
+      "phone": "1-800-USA-RAIL (Amtrak)",
+      "hours": "Station waiting room and ticket office: daily 9:00 AM - 9:00 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-26."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed station building with a waiting room at 250 North Lamar Boulevard (per Amtrak's station page)"
+        },
+        {
+          "label": "Other baggage services",
+          "value": "Checked baggage service available; no checked baggage storage; bike boxes for sale; baggage carts available (with Fee); ski bags not available; Amtrak Express shipping not available; shipping boxes for sale; baggage assistance provided by station staff (per Amtrak's station page)"
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page lists same-day and overnight parking, which Amtrak cannot guarantee, and says the station has no elevator.",
+      "sources": [
+        {
+          "label": "Amtrak Austin, TX station page",
+          "url": "https://www.amtrak.com/stations/aus"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ],
+  "tips": [
+    "Austin-Bergstrom International Airport (AUS): the airport's Travel Tips page and its Lost & Found and Other Resources page, checked December 26, 2026, do not list a luggage storage service or lockers.",
+    "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-26), so combining small bags into one piece can save money.",
+    "Amtrak's Austin station page lists waiting room and ticket office hours of 9:00 AM - 9:00 PM daily; confirm bag storage hours with station staff before you go.",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Austin's Amtrak station?",
+      "a": "Amtrak's station page for Austin, 250 North Lamar Boulevard, lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-26. The waiting room and ticket office are listed as open daily 9:00 AM - 9:00 PM; confirm bag storage hours with station staff."
+    },
+    {
+      "q": "Does Austin-Bergstrom International Airport (AUS) list luggage storage?",
+      "a": "AUS's Travel Tips page and its Lost & Found and Other Resources page, checked December 26, 2026, do not list luggage storage or lockers."
+    },
+    {
+      "q": "Where can I leave bags in Austin?",
+      "a": "Amtrak Austin station's bag storage is the official staffed option listed here. App-booked drop-off shops around the city are another option; check their own listings for hours and prices."
+    }
+  ]
+}
