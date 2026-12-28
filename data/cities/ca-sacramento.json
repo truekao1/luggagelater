@@ -1,0 +1,69 @@
+{
+  "city": "Sacramento",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "sacramento",
+  "lastUpdated": "2026-12-27",
+  "metaDescription": "Luggage storage in Sacramento, CA: Amtrak's Sacramento Valley Station at 401 I Street lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-27).",
+  "intro": "Sacramento's official staffed bag storage listed here is at Amtrak's Sacramento Valley Station, 401 I Street, which lists \"Bag storage (with Fee).\" The station is staffed, and its waiting room and ticket office are open daily from 5:00 AM to 11:59 PM. Checked on December 27, 2026.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Sacramento Valley Station (SAC)",
+      "website": "https://www.amtrak.com/stations/sac",
+      "address": {
+        "street": "401 I Street",
+        "locality": "Sacramento",
+        "region": "CA",
+        "postalCode": "95814"
+      },
+      "phone": "1-800-USA-RAIL (Amtrak)",
+      "hours": "Station waiting room and ticket office: daily 5:00 AM - 11:59 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-27."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed station building with a waiting room at 401 I Street (per Amtrak's station page)"
+        },
+        {
+          "label": "Other baggage services",
+          "value": "Checked baggage service available; checked baggage storage available; bike boxes for sale; no baggage carts; ski bags for sale; Amtrak Express shipping not available; shipping boxes for sale; baggage assistance provided by station staff (per Amtrak's station page)"
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station page lists same-day and overnight parking, which Amtrak cannot guarantee, and says the station has no elevator.",
+      "sources": [
+        {
+          "label": "Amtrak Sacramento, CA station page",
+          "url": "https://www.amtrak.com/stations/sac"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ],
+  "tips": [
+    "Sacramento International Airport (SMF): the airport's Services page, checked December 27, 2026, lists Smarte Carte luggage carts for rent but does not list a luggage storage service or lockers.",
+    "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-27), so combining small bags into one piece can save money.",
+    "Amtrak says Sacramento Valley Station is undergoing a multi-year renovation; confirm bag storage hours with station staff before you go.",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Sacramento's Amtrak station?",
+      "a": "Amtrak's station page for Sacramento Valley Station, 401 I Street, lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-27. The waiting room and ticket office are listed as open daily 5:00 AM - 11:59 PM; confirm bag storage hours with station staff."
+    },
+    {
+      "q": "Does Sacramento International Airport (SMF) list luggage storage?",
+      "a": "SMF's Services page, checked December 27, 2026, lists luggage carts for rent but does not list luggage storage or lockers."
+    },
+    {
+      "q": "Where can I leave bags in Sacramento?",
+      "a": "Amtrak Sacramento Valley Station's bag storage is the official staffed option listed here. App-booked drop-off shops around the city are another option; check their own listings for hours and prices."
+    }
+  ]
+}
