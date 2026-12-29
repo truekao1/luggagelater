@@ -1,0 +1,69 @@
+{
+  "city": "Pittsburgh",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "citySlug": "pittsburgh",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Luggage storage in Pittsburgh, PA: Amtrak's Union Station at 1100 Liberty Avenue lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-28).",
+  "intro": "Pittsburgh's official staffed bag storage listed here is at Amtrak's Union Station, 1100 Liberty Avenue, which lists \"Bag storage (with Fee).\" Pittsburgh International Airport says it does not have lockers or luggage storage areas. Checked on December 28, 2026.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Pittsburgh Union Station (PGH)",
+      "website": "https://www.amtrak.com/stations/pgh",
+      "address": {
+        "street": "1100 Liberty Avenue",
+        "locality": "Pittsburgh",
+        "region": "PA",
+        "postalCode": "15222"
+      },
+      "phone": "1-800-USA-RAIL (Amtrak)",
+      "hours": "Station waiting room and ticket office: daily 12:00 AM - 4:00 PM and 7:00 PM - 11:59 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-28."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed station building with a waiting room at 1100 Liberty Avenue, in the area of the Golden Triangle (per Amtrak's station page)"
+        },
+        {
+          "label": "Other baggage services",
+          "value": "Checked baggage service available; checked baggage storage available; bike boxes for sale; no baggage carts; ski bags for sale; Amtrak Express shipping not available; shipping boxes for sale; baggage assistance provided by station staff (per Amtrak's station page)"
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page). The station has no parking of its own; Amtrak says nearby public parking is available. The station has an elevator.",
+      "sources": [
+        {
+          "label": "Amtrak Pittsburgh, PA station page",
+          "url": "https://www.amtrak.com/stations/pgh"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ],
+  "tips": [
+    "Pittsburgh International Airport (PIT): the airport's FAQ, checked December 28, 2026, says the airport does not have lockers or luggage storage areas. Its Traveling with Kids page lists SmarteCarte luggage carts at 10 locations.",
+    "Amtrak lists the station's waiting room and ticket office as closed daily from 4:00 PM to 7:00 PM, so plan to drop off or collect bags outside that gap and confirm storage hours with station staff.",
+    "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-28), so combining small bags into one piece can save money.",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Pittsburgh's Amtrak station?",
+      "a": "Amtrak's station page for Pittsburgh Union Station, 1100 Liberty Avenue, lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public, as listed on 2026-12-28. The waiting room and ticket office are listed as open daily 12:00 AM - 4:00 PM and 7:00 PM - 11:59 PM; confirm bag storage hours with station staff."
+    },
+    {
+      "q": "Does Pittsburgh International Airport (PIT) have luggage storage?",
+      "a": "No. Pittsburgh International Airport's FAQ, checked December 28, 2026, says the airport does not have lockers or luggage storage areas."
+    },
+    {
+      "q": "Where can I leave bags in Pittsburgh?",
+      "a": "Amtrak Pittsburgh Union Station's bag storage is the official staffed option listed here. App-booked drop-off shops around the city are another option; check their own listings for hours and prices."
+    }
+  ]
+}
