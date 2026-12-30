@@ -1,0 +1,69 @@
+{
+  "city": "Kansas City",
+  "state": "MO",
+  "stateName": "Missouri",
+  "citySlug": "kansas-city",
+  "lastUpdated": "2026-12-29",
+  "metaDescription": "Luggage storage in Kansas City, MO: Amtrak's station at Union Station, 30 West Pershing Road, lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-29).",
+  "intro": "Kansas City's official staffed bag storage listed here is at Amtrak's station inside Union Station, 30 West Pershing Road, which lists \"Bag storage (with Fee).\" Kansas City International Airport says it does not offer lockers. Checked on December 29, 2026.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Kansas City Union Station (KCY)",
+      "website": "https://www.amtrak.com/stations/kcy",
+      "address": {
+        "street": "30 West Pershing Road",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64108"
+      },
+      "phone": "1-800-USA-RAIL (Amtrak)",
+      "hours": "Station waiting room and ticket office: daily 6:00 AM - 10:45 PM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-29."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed Amtrak station building with a waiting room at Union Station, 30 West Pershing Road (per Amtrak's station page)"
+        },
+        {
+          "label": "Other baggage services",
+          "value": "Amtrak Express shipping not available; no checked baggage service; checked baggage storage available; bike boxes for sale; baggage carts available; ski bags for sale; shipping boxes for sale; baggage assistance provided by the ticket office, which may be delayed (per Amtrak's station page)"
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page).",
+      "sources": [
+        {
+          "label": "Amtrak Kansas City, MO station page",
+          "url": "https://www.amtrak.com/stations/kcy"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "tips": [
+    "Kansas City International Airport (MCI): the airport's Traveler Services page, checked December 29, 2026, says the airport does not offer lockers. It lists baggage carts for rent near the baggage carousels on the lower Arrivals level.",
+    "Collect stored bags before the station's listed daily closing at 10:45 PM, and confirm storage hours with station staff.",
+    "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-29), so combining small bags into one piece can save money.",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Kansas City's Amtrak station?",
+      "a": "Amtrak's station page for Kansas City Union Station, 30 West Pershing Road, lists \"Bag storage (with Fee).\" Amtrak lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-29. The waiting room and ticket office are listed as open daily 6:00 AM - 10:45 PM; confirm bag storage hours with station staff."
+    },
+    {
+      "q": "Does Kansas City International Airport (MCI) have luggage lockers?",
+      "a": "No. Kansas City International Airport's Traveler Services page, checked December 29, 2026, says the airport does not offer lockers."
+    },
+    {
+      "q": "Can I use Amtrak bag storage without a train ticket?",
+      "a": "Yes. Amtrak says temporary bag storage is available to Amtrak customers with a valid ticket and to the general public with a valid photo ID. Public storage is $30 per item per 24 hours, as listed on 2026-12-29."
+    }
+  ]
+}
