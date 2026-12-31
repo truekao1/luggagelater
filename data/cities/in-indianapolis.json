@@ -1,0 +1,65 @@
+{
+  "city": "Indianapolis",
+  "state": "IN",
+  "stateName": "Indiana",
+  "citySlug": "indianapolis",
+  "lastUpdated": "2026-12-30",
+  "metaDescription": "Luggage storage in Indianapolis, IN: Amtrak's station at 350 South Illinois Street lists bag storage with a fee ($20 per item per 24 hours with a ticket, $30 for the general public, as listed on 2026-12-30). Station hours are limited.",
+  "intro": "Amtrak's staffed station at 350 South Illinois Street, south of historic Union Station, lists \"Bag storage (with Fee).\" The station is shared by Amtrak and intercity bus operators. Its waiting room and ticket office are open only at limited hours, often around early morning and late night, so check the hours before leaving bags there. Checked on December 30, 2026.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Indianapolis station (IND)",
+      "website": "https://www.amtrak.com/stations/ind",
+      "address": {
+        "street": "350 South Illinois Street",
+        "locality": "Indianapolis",
+        "region": "IN",
+        "postalCode": "46225"
+      },
+      "phone": "1-800-USA-RAIL (Amtrak)",
+      "hours": "Station waiting room and ticket office: Monday 4:00 AM - 11:30 AM; Tuesday 10:30 PM - 11:59 PM; Wednesday 12:00 AM - 1:30 AM and 11:00 PM - 11:59 PM; Thursday 12:00 AM - 11:30 AM and 10:30 PM - 11:59 PM; Friday 12:00 AM - 1:30 AM, 4:00 AM - 11:30 AM and 11:00 PM - 11:59 PM; Saturday 12:00 AM - 11:30 AM and 10:30 PM - 11:59 PM; Sunday 12:00 AM - 1:30 AM and 4:00 AM - 11:30 AM (per Amtrak's station page). Bag storage hours are not listed separately, so confirm with station staff.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Amtrak's station page lists \"Bag storage (with Fee)\" and says a storage fee may apply. Amtrak's baggage services page lists temporary bag storage at $20 per item per 24 hours for Amtrak customers (valid ticket) and $30 per item for the general public (valid photo ID), as listed on 2026-12-30."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed Amtrak station building with a waiting room in the intermodal center south of historic Union Station, shared with intercity bus operators (per Amtrak's station page)"
+        },
+        {
+          "label": "Other baggage services",
+          "value": "Checked baggage service available; checked baggage storage available; bike boxes and shipping boxes for sale; baggage assistance provided by station staff; no baggage carts (per Amtrak's station page)"
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period (per Amtrak's baggage services page).",
+      "sources": [
+        {
+          "label": "Amtrak Indianapolis, IN station page",
+          "url": "https://www.amtrak.com/stations/ind"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ],
+  "tips": [
+    "Indianapolis International Airport (IND): the airport's Services page, checked December 30, 2026, does not list luggage storage or lockers among its services. Guest Services can be reached at 317-487-7243.",
+    "The Amtrak station's published hours do not cover weekday afternoons. Arrange a pickup time with station staff before you leave your bags.",
+    "Amtrak charges per item per 24-hour period ($20 with ticket, $30 public, as listed on 2026-12-30).",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store bags at the Indianapolis Amtrak station without a train ticket?",
+      "a": "Amtrak says temporary bag storage is available to Amtrak customers with a valid ticket and to the general public with a valid photo ID. The general public rate is $30 per item per 24 hours (as listed on 2026-12-30)."
+    },
+    {
+      "q": "Is the Indianapolis Amtrak station open every afternoon?",
+      "a": "No. Amtrak's published waiting room and ticket office hours for Indianapolis do not list afternoon openings on any day of the week, as checked on December 30, 2026."
+    }
+  ]
+}
