@@ -1,0 +1,72 @@
+{
+  "city": "Nashville",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "citySlug": "nashville",
+  "lastUpdated": "2026-12-31",
+  "metaDescription": "Luggage storage in Nashville, TN: Nashville Luggage Drop at 501 Union Street lists storage at $7.95 per item (sale price, as listed on 2026-12-31), with staffed walk-in hours daily from 9:00 AM to 5:00 PM.",
+  "intro": "Nashville Luggage Drop runs a dedicated luggage storage location at 501 Union Street, lower level, in downtown Nashville. It accepts luggage, backpacks and other bags, and also offers paid pickup and delivery. Checked on December 31, 2026.",
+  "listings": [
+    {
+      "name": "Nashville Luggage Drop — Downtown Nashville",
+      "website": "https://nashvilleluggagestorage.com/",
+      "address": {
+        "street": "501 Union Street, Lower Level",
+        "locality": "Nashville",
+        "region": "TN",
+        "postalCode": "37219"
+      },
+      "phone": "(877) 730-2450",
+      "hours": "Staffed walk-in hours daily 9:00 AM - 5:00 PM. The site also lists separate self storage available 24/7.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Luggage Drop lists $7.95 per item. Nashville Luggage Drop's product page marks this as a sale price, reduced from $10.00 (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Where",
+          "value": "Lower level of 501 Union Street in downtown Nashville's Art District, close to Broadway (per the operator's site)"
+        },
+        {
+          "label": "Pickup and delivery",
+          "value": "Scheduled pickup or drop-off is a flat $25. Scheduled pickup or drop-off outside regular storage hours is $25 per reservation (as listed on 2026-12-31)."
+        },
+        {
+          "label": "Accepted items",
+          "value": "Luggage, gym bags, backpacks and other items; the operator says it will take anything one person can pick up."
+        }
+      ],
+      "notes": "Items in the staffed storage room are tagged and sealed. Your phone number serves as your claim check. Booking changes can be made at 615-802-3500.",
+      "sources": [
+        {
+          "label": "Nashville Luggage Drop website",
+          "url": "https://nashvilleluggagestorage.com/"
+        },
+        {
+          "label": "Nashville Luggage Drop luggage storage price",
+          "url": "https://nashvilleluggagestorage.com/product/luggage-storage/"
+        },
+        {
+          "label": "Luggage Drop location listings",
+          "url": "https://www.luggagedrop.com/explore?location=Nashville%2C+TN"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ],
+  "tips": [
+    "Nashville International Airport (BNA): the airport's official help center says BNA does not have luggage storage facilities or lockers. This answer, checked December 31, 2026, was last modified by the airport in June 2021: https://flynashville.freshdesk.com/support/solutions/articles/61000295664-does-bna-have-luggage-storage-facilities-",
+    "Call ahead for pickup or drop-off outside the staffed walk-in hours.",
+    "Staying at a hotel? Ask the front desk whether it will hold bags after check-out before paying for storage."
+  ],
+  "faqs": [
+    {
+      "q": "How much is luggage storage at Nashville Luggage Drop?",
+      "a": "Nashville Luggage Drop lists luggage storage at a sale price of $7.95, and Luggage Drop's listings show $7.95 per item for the downtown location (as listed on 2026-12-31)."
+    },
+    {
+      "q": "Can I pick up my luggage outside staffed hours?",
+      "a": "Nashville Luggage Drop says it can arrange pickup or drop-off outside regular storage hours for a flat $25 per reservation (as listed on 2026-12-31). It also lists separate 24/7 self storage."
+    }
+  ]
+}
