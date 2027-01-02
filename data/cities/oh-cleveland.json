@@ -1,0 +1,63 @@
+{
+  "city": "Cleveland",
+  "state": "OH",
+  "stateName": "Ohio",
+  "citySlug": "cleveland",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Luggage storage in Cleveland, OH: Amtrak's Lakefront Station lists paid bag storage at $20 per item per 24 hours for Amtrak customers and $30 for the general public (as listed on 2027-01-01).",
+  "intro": "Amtrak's staffed Lakefront Station at 200 Cleveland Memorial Shoreway lists paid bag storage for travelers and the general public. The station's listed hours are overnight and early morning, so confirm storage hours with Amtrak before leaving your bags. Checked on January 1, 2027.",
+  "listings": [
+    {
+      "name": "Amtrak bag storage — Cleveland Lakefront Station",
+      "website": "https://www.amtrak.com/stations/cle",
+      "address": {
+        "street": "200 Cleveland Memorial Shoreway",
+        "locality": "Cleveland",
+        "region": "OH",
+        "postalCode": "44114"
+      },
+      "phone": null,
+      "hours": "Amtrak lists waiting room and ticket office hours as 12:00 AM–7:30 AM Monday–Thursday, Saturday and Sunday, and 12:00 AM–2:30 PM on Friday. Storage hours are not listed separately; confirm with Amtrak.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$20 per item per 24 hours for Amtrak customers (valid ticket required); $30 per item per 24 hours for the general public (valid photo ID required), as listed on 2027-01-01."
+        },
+        {
+          "label": "Where",
+          "value": "Staffed station building with a waiting room; the station page lists \"Bag storage (with Fee)\" and \"Checked baggage storage available\"."
+        },
+        {
+          "label": "Who can use it",
+          "value": "Amtrak customers and the general public, per Amtrak's baggage services page."
+        }
+      ],
+      "notes": "Items stored longer than 24 hours are charged again at the start of each additional 24-hour period.",
+      "sources": [
+        {
+          "label": "Amtrak Cleveland station page",
+          "url": "https://www.amtrak.com/stations/cle"
+        },
+        {
+          "label": "Amtrak at-station baggage services (rates)",
+          "url": "https://www.amtrak.com/baggage-services"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "Cleveland Hopkins International Airport (CLE): the airport's official amenities page, checked January 1, 2027, does not list luggage storage or lockers among its amenities: https://www.clevelandairport.com/airport/amenities",
+    "Call Amtrak at 1-800-USA-RAIL to confirm when you can drop off and collect stored bags, especially if you need storage during the afternoon or evening."
+  ],
+  "faqs": [
+    {
+      "q": "Can I store luggage at Cleveland's Amtrak station without a train ticket?",
+      "a": "Yes. Amtrak offers temporary bag storage to the general public with a valid photo ID. The general public rate is $30 per item per 24 hours (as listed on 2027-01-01)."
+    },
+    {
+      "q": "How much is bag storage at Cleveland Lakefront Station?",
+      "a": "Amtrak lists $20 per item per 24 hours for Amtrak customers and $30 per item per 24 hours for the general public (as listed on 2027-01-01)."
+    }
+  ]
+}
